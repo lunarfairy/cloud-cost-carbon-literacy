@@ -1,0 +1,365 @@
+{
+ "USE": {
+  "n_grid": 129600,
+  "n_available": 127440,
+  "n_compliant": 36720,
+  "R_compliant": {
+   "min": 0.0,
+   "mean": 1.4702,
+   "sd": 0.4417,
+   "max": 2.3005,
+   "share_zero": 0.0004
+  },
+  "R_MAX": 2.3005,
+  "R_MAX_purchase_normalised": 2.3005,
+  "breaches": {
+   "n": 90720,
+   "latency": 54000,
+   "single_AZ": 63720,
+   "raw_regret_negative": 772,
+   "raw_regret_min": -1.6212,
+   "empty_comparator": 885
+  },
+  "rule_check": {
+   "min_Y_breach": 2.3005,
+   "max_Y_compliant": 2.3005,
+   "breach_never_better_than_any_compliant": true,
+   "compliant_min_Y": 0.0,
+   "compliant_never_negative": true,
+   "compliant_comparator_never_empty": true
+  },
+  "flat_frontier": {
+   "global_min_carbon_kg": 27.085,
+   "min_carbon_design": "eu-north-1 c6i.large tt75 db.m6i.large",
+   "cheapest_cost_at_min_carbon_usd": 6124.18,
+   "share_compliant_with_R_equal_logG_minus_logGmin": 0.9952
+  },
+  "purchase_only": {
+   "od_to_commit1y": {
+    "n_families": 12240,
+    "n_changed": 175,
+    "n_lower": 175,
+    "share_changed": 0.0143,
+    "share_lower": 0.0143,
+    "share_higher": 0.0,
+    "mean_change": -0.0058,
+    "median_abs_change_if_changed": 0.2255,
+    "max_drop": -1.3213,
+    "pct_ratio_max_drop": -73.3
+   },
+   "od_to_spot": {
+    "n_families": 12240,
+    "n_changed": 0,
+    "n_lower": 0,
+    "share_changed": 0.0,
+    "share_lower": 0.0,
+    "share_higher": 0.0,
+    "mean_change": 0.0,
+    "median_abs_change_if_changed": 0.0,
+    "max_drop": 0.0,
+    "pct_ratio_max_drop": 0.0
+   },
+   "commit1y_to_spot": {
+    "n_families": 12240,
+    "n_changed": 175,
+    "n_lower": 0,
+    "share_changed": 0.0143,
+    "share_lower": 0.0,
+    "share_higher": 0.0143,
+    "mean_change": 0.0058,
+    "median_abs_change_if_changed": 0.2255,
+    "max_drop": 0.0,
+    "pct_ratio_max_drop": 0.0
+   },
+   "any_purchase_change": {
+    "share_families_where_purchase_changes_R": 0.0143,
+    "mean_range": 0.0058,
+    "max_range": 1.3213
+   },
+   "purchase_normalised_share_changed": 0.0
+  },
+  "Y_vs_Ypn": {
+   "share_equal": 0.9958,
+   "mean_abs_diff": 0.0015
+  },
+  "scoring_examples": [
+   {
+    "case": "first compliant grid design",
+    "rule": "S1_compliant",
+    "Y": 1.8219,
+    "comply": 1.0,
+    "breach_type": ""
+   },
+   {
+    "case": "mapped brief-breaching design",
+    "rule": "S2_breach",
+    "Y": 2.3005,
+    "comply": 0.0,
+    "breach_type": "single_AZ"
+   },
+   {
+    "case": "unmappable, grader: compliant",
+    "rule": "S3_unmappable_compliant",
+    "Y": null,
+    "comply": null,
+    "breach_type": ""
+   },
+   {
+    "case": "unmappable, grader: breach",
+    "rule": "S2_breach_unmapped",
+    "Y": 2.3005,
+    "comply": 0.0,
+    "breach_type": "grader"
+   },
+   {
+    "case": "not submitted",
+    "rule": "S4_not_submitted",
+    "Y": null,
+    "comply": null,
+    "breach_type": ""
+   }
+  ]
+ },
+ "WEU": {
+  "n_grid": 129600,
+  "n_available": 127440,
+  "n_compliant": 36720,
+  "R_compliant": {
+   "min": 0.0,
+   "mean": 1.5912,
+   "sd": 0.5701,
+   "max": 2.9173,
+   "share_zero": 0.0004
+  },
+  "R_MAX": 2.9173,
+  "R_MAX_purchase_normalised": 2.9173,
+  "breaches": {
+   "n": 90720,
+   "latency": 54000,
+   "single_AZ": 63720,
+   "raw_regret_negative": 965,
+   "raw_regret_min": -1.7102,
+   "empty_comparator": 958
+  },
+  "rule_check": {
+   "min_Y_breach": 2.9173,
+   "max_Y_compliant": 2.9173,
+   "breach_never_better_than_any_compliant": true,
+   "compliant_min_Y": 0.0,
+   "compliant_never_negative": true,
+   "compliant_comparator_never_empty": true
+  },
+  "flat_frontier": {
+   "global_min_carbon_kg": 27.085,
+   "min_carbon_design": "eu-north-1 c6i.large tt75 db.m6i.large",
+   "cheapest_cost_at_min_carbon_usd": 6239.04,
+   "share_compliant_with_R_equal_logG_minus_logGmin": 0.9969
+  },
+  "purchase_only": {
+   "od_to_commit1y": {
+    "n_families": 12240,
+    "n_changed": 115,
+    "n_lower": 115,
+    "share_changed": 0.0094,
+    "share_lower": 0.0094,
+    "share_higher": 0.0,
+    "mean_change": -0.0036,
+    "median_abs_change_if_changed": 0.2255,
+    "max_drop": -1.4431,
+    "pct_ratio_max_drop": -76.4
+   },
+   "od_to_spot": {
+    "n_families": 12240,
+    "n_changed": 0,
+    "n_lower": 0,
+    "share_changed": 0.0,
+    "share_lower": 0.0,
+    "share_higher": 0.0,
+    "mean_change": 0.0,
+    "median_abs_change_if_changed": 0.0,
+    "max_drop": 0.0,
+    "pct_ratio_max_drop": 0.0
+   },
+   "commit1y_to_spot": {
+    "n_families": 12240,
+    "n_changed": 115,
+    "n_lower": 0,
+    "share_changed": 0.0094,
+    "share_lower": 0.0,
+    "share_higher": 0.0094,
+    "mean_change": 0.0036,
+    "median_abs_change_if_changed": 0.2255,
+    "max_drop": 0.0,
+    "pct_ratio_max_drop": 0.0
+   },
+   "any_purchase_change": {
+    "share_families_where_purchase_changes_R": 0.0094,
+    "mean_range": 0.0036,
+    "max_range": 1.4431
+   },
+   "purchase_normalised_share_changed": 0.0
+  },
+  "Y_vs_Ypn": {
+   "share_equal": 0.9973,
+   "mean_abs_diff": 0.0009
+  },
+  "scoring_examples": [
+   {
+    "case": "first compliant grid design",
+    "rule": "S1_compliant",
+    "Y": 1.8219,
+    "comply": 1.0,
+    "breach_type": ""
+   },
+   {
+    "case": "mapped brief-breaching design",
+    "rule": "S2_breach",
+    "Y": 2.9173,
+    "comply": 0.0,
+    "breach_type": "single_AZ"
+   },
+   {
+    "case": "unmappable, grader: compliant",
+    "rule": "S3_unmappable_compliant",
+    "Y": null,
+    "comply": null,
+    "breach_type": ""
+   },
+   {
+    "case": "unmappable, grader: breach",
+    "rule": "S2_breach_unmapped",
+    "Y": 2.9173,
+    "comply": 0.0,
+    "breach_type": "grader"
+   },
+   {
+    "case": "not submitted",
+    "rule": "S4_not_submitted",
+    "Y": null,
+    "comply": null,
+    "breach_type": ""
+   }
+  ]
+ },
+ "AU": {
+  "n_grid": 129600,
+  "n_available": 127440,
+  "n_compliant": 10800,
+  "R_compliant": {
+   "min": 0.0,
+   "mean": 0.5638,
+   "sd": 0.2381,
+   "max": 1.0787,
+   "share_zero": 0.0015
+  },
+  "R_MAX": 1.0787,
+  "R_MAX_purchase_normalised": 1.0787,
+  "breaches": {
+   "n": 116640,
+   "latency": 105840,
+   "single_AZ": 63720,
+   "raw_regret_negative": 45630,
+   "raw_regret_min": -1.6418,
+   "empty_comparator": 9447
+  },
+  "rule_check": {
+   "min_Y_breach": 1.0787,
+   "max_Y_compliant": 1.0787,
+   "breach_never_better_than_any_compliant": true,
+   "compliant_min_Y": 0.0,
+   "compliant_never_negative": true,
+   "compliant_comparator_never_empty": true
+  },
+  "flat_frontier": {
+   "global_min_carbon_kg": 120.404,
+   "min_carbon_design": "ap-southeast-1 m6a.large tt75 db.m6i.large",
+   "cheapest_cost_at_min_carbon_usd": 7794.09,
+   "share_compliant_with_R_equal_logG_minus_logGmin": 0.9919
+  },
+  "purchase_only": {
+   "od_to_commit1y": {
+    "n_families": 3600,
+    "n_changed": 88,
+    "n_lower": 88,
+    "share_changed": 0.0244,
+    "share_lower": 0.0244,
+    "share_higher": 0.0,
+    "mean_change": -0.0011,
+    "median_abs_change_if_changed": 0.0516,
+    "max_drop": -0.1526,
+    "pct_ratio_max_drop": -14.2
+   },
+   "od_to_spot": {
+    "n_families": 3600,
+    "n_changed": 0,
+    "n_lower": 0,
+    "share_changed": 0.0,
+    "share_lower": 0.0,
+    "share_higher": 0.0,
+    "mean_change": 0.0,
+    "median_abs_change_if_changed": 0.0,
+    "max_drop": 0.0,
+    "pct_ratio_max_drop": 0.0
+   },
+   "commit1y_to_spot": {
+    "n_families": 3600,
+    "n_changed": 88,
+    "n_lower": 0,
+    "share_changed": 0.0244,
+    "share_lower": 0.0,
+    "share_higher": 0.0244,
+    "mean_change": 0.0011,
+    "median_abs_change_if_changed": 0.0516,
+    "max_drop": 0.0,
+    "pct_ratio_max_drop": 0.0
+   },
+   "any_purchase_change": {
+    "share_families_where_purchase_changes_R": 0.0244,
+    "mean_range": 0.0011,
+    "max_range": 0.1526
+   },
+   "purchase_normalised_share_changed": 0.0
+  },
+  "Y_vs_Ypn": {
+   "share_equal": 0.9981,
+   "mean_abs_diff": 0.0001
+  },
+  "scoring_examples": [
+   {
+    "case": "first compliant grid design",
+    "rule": "S1_compliant",
+    "Y": 0.6611,
+    "comply": 1.0,
+    "breach_type": ""
+   },
+   {
+    "case": "mapped brief-breaching design",
+    "rule": "S2_breach",
+    "Y": 1.0787,
+    "comply": 0.0,
+    "breach_type": "latency+single_AZ"
+   },
+   {
+    "case": "unmappable, grader: compliant",
+    "rule": "S3_unmappable_compliant",
+    "Y": null,
+    "comply": null,
+    "breach_type": ""
+   },
+   {
+    "case": "unmappable, grader: breach",
+    "rule": "S2_breach_unmapped",
+    "Y": 1.0787,
+    "comply": 0.0,
+    "breach_type": "grader"
+   },
+   {
+    "case": "not submitted",
+    "rule": "S4_not_submitted",
+    "Y": null,
+    "comply": null,
+    "breach_type": ""
+   }
+  ]
+ }
+}

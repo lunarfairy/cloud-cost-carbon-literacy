@@ -1,0 +1,203 @@
+{
+ "case1": {
+  "cost_change_pct": -56.533331241468886,
+  "carbon_change_pct": {
+   "LB_CCF": -45.32531413310562,
+   "LB_BZ": -42.70276401066444,
+   "LB_G25": -45.604405380273846,
+   "MB_LIST": -58.15296803652967,
+   "MB_LIST_RES": -58.15296803652967,
+   "MB_RES_ALL": -46.69015937151772,
+   "MB_AMZ": -58.15296803652967
+  },
+  "interval": {
+   "cost_pct": {
+    "p05": -57.4248629840469,
+    "p50": -56.5556835314499,
+    "p95": -55.55679214485786,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_LB_CCF": {
+    "p05": -47.747795139510565,
+    "p50": -45.18124679721136,
+    "p95": -41.83015732648476,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_LB_BZ": {
+    "p05": -45.286599430363076,
+    "p50": -42.64554693157534,
+    "p95": -39.213262757451695,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_LB_G25": {
+    "p05": -48.03217708926719,
+    "p50": -45.46244682039517,
+    "p95": -42.168092004905965,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_MB_LIST": {
+    "p05": -58.17579908675798,
+    "p50": -58.13527397260275,
+    "p95": -58.089041095890416,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_MB_LIST_RES": {
+    "p05": -58.17579908675798,
+    "p50": -58.13527397260275,
+    "p95": -58.089041095890416,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_MB_RES_ALL": {
+    "p05": -48.78930467892842,
+    "p50": -46.51795825777517,
+    "p95": -43.23685392058266,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_MB_AMZ": {
+    "p05": -58.17579908675798,
+    "p50": -58.13527397260275,
+    "p95": -58.089041095890416,
+    "p_reduction": 1.0
+   }
+  }
+ },
+ "case2": {
+  "cost_change_pct": -56.57418884815421,
+  "carbon_change_pct": {
+   "LB_CCF": -43.39457426865694,
+   "LB_BZ": -41.449955271067005,
+   "LB_G25": -44.24358735117622,
+   "MB_LIST": -43.39457426865694,
+   "MB_LIST_RES": -41.921108503148574,
+   "MB_RES_ALL": -41.921108503148574,
+   "MB_AMZ": -58.15296803652967
+  }
+ },
+ "rerank": [
+  {
+   "design": "D1",
+   "region": "us-east-1",
+   "web": "m6i.large",
+   "policy": "tt60",
+   "purchase": "od",
+   "db": "db.m6i.large",
+   "az": "Multi-AZ",
+   "s3": "std",
+   "cdn": 0,
+   "cost_usd": 8641.78590436739,
+   "feasible": true,
+   "LB_CCF": 110.09802577211549,
+   "LB_BZ": 96.82818728300637,
+   "LB_G25": 105.32507722456688,
+   "MB_LIST": 29.59393446775114,
+   "MB_RES_ALL": 89.78815464454098,
+   "MB_AMZ": 29.59393446775114,
+   "rank_LB_CCF": 5,
+   "rank_LB_BZ": 4,
+   "rank_LB_G25": 5,
+   "rank_MB_LIST": 1,
+   "rank_MB_RES_ALL": 4,
+   "rank_MB_AMZ": 1
+  },
+  {
+   "design": "D2",
+   "region": "us-west-2",
+   "web": "m6i.large",
+   "policy": "tt60",
+   "purchase": "od",
+   "db": "db.m6i.large",
+   "az": "Multi-AZ",
+   "s3": "std",
+   "cdn": 0,
+   "cost_usd": 8641.78590436739,
+   "feasible": true,
+   "LB_CCF": 95.4409164677666,
+   "LB_BZ": 96.82818728300637,
+   "LB_G25": 51.168094007620766,
+   "MB_LIST": 29.59393446775114,
+   "MB_RES_ALL": 95.25324092471216,
+   "MB_AMZ": 29.59393446775114,
+   "rank_LB_CCF": 4,
+   "rank_LB_BZ": 4,
+   "rank_LB_G25": 4,
+   "rank_MB_LIST": 1,
+   "rank_MB_RES_ALL": 5,
+   "rank_MB_AMZ": 1
+  },
+  {
+   "design": "D3",
+   "region": "eu-north-1",
+   "web": "m6i.large",
+   "policy": "tt60",
+   "purchase": "od",
+   "db": "db.m6i.large",
+   "az": "Multi-AZ",
+   "s3": "std",
+   "cdn": 0,
+   "cost_usd": 8930.499111966026,
+   "feasible": true,
+   "LB_CCF": 31.357790127628064,
+   "LB_BZ": 24.06914131308325,
+   "LB_G25": 33.869079623377836,
+   "MB_LIST": 29.59393446775114,
+   "MB_RES_ALL": 75.57765152074255,
+   "MB_AMZ": 29.59393446775114,
+   "rank_LB_CCF": 1,
+   "rank_LB_BZ": 1,
+   "rank_LB_G25": 2,
+   "rank_MB_LIST": 1,
+   "rank_MB_RES_ALL": 3,
+   "rank_MB_AMZ": 1
+  },
+  {
+   "design": "D4",
+   "region": "eu-west-3",
+   "web": "m6i.large",
+   "policy": "tt60",
+   "purchase": "od",
+   "db": "db.m6i.large",
+   "az": "Multi-AZ",
+   "s3": "std",
+   "cdn": 0,
+   "cost_usd": 9558.978985070426,
+   "feasible": true,
+   "LB_CCF": 45.90959932161269,
+   "LB_BZ": 36.85709484719095,
+   "LB_G25": 33.0841638547326,
+   "MB_LIST": 29.59393446775114,
+   "MB_RES_ALL": 33.366380760312914,
+   "MB_AMZ": 29.59393446775114,
+   "rank_LB_CCF": 2,
+   "rank_LB_BZ": 2,
+   "rank_LB_G25": 1,
+   "rank_MB_LIST": 1,
+   "rank_MB_RES_ALL": 1,
+   "rank_MB_AMZ": 1
+  },
+  {
+   "design": "D5",
+   "region": "ca-central-1",
+   "web": "m6g.large",
+   "policy": "tt60",
+   "purchase": "od",
+   "db": "db.m6g.large",
+   "az": "Multi-AZ",
+   "s3": "std",
+   "cdn": 0,
+   "cost_usd": 8504.63166577346,
+   "feasible": true,
+   "LB_CCF": 67.53543708765656,
+   "LB_BZ": 43.83398512365936,
+   "LB_G25": 46.423649556698805,
+   "MB_LIST": 44.11870091324201,
+   "MB_RES_ALL": 67.53543708765656,
+   "MB_AMZ": 44.11870091324201,
+   "rank_LB_CCF": 3,
+   "rank_LB_BZ": 3,
+   "rank_LB_G25": 3,
+   "rank_MB_LIST": 5,
+   "rank_MB_RES_ALL": 2,
+   "rank_MB_AMZ": 5
+  }
+ ]
+}

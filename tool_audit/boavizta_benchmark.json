@@ -1,0 +1,878 @@
+{
+ "boaviztapi_install": "pip install --target bzlib boaviztapi==2.5.0",
+ "hours": 8760,
+ "load_pct": 50,
+ "note": "Requests use ?duration=<hours>&criteria=gwp; time_workload is an average load percentage.",
+ "boaviztapi_version_installed": "2.5.0",
+ "local_server_ready_s": 28.8,
+ "local": {
+  "GET /v1/utils/version": {
+   "status": 200,
+   "body_head": "\"2.5.0\""
+  },
+  "GET /v1/cloud/instance/all_providers": {
+   "status": 200,
+   "body_head": "[\"aws\",\"azure\",\"gcp\",\"ovhcloud\",\"scaleway\"]"
+  },
+  "aws_instance_catalogue": {
+   "status": 200,
+   "n": 1479,
+   "has_m6i.large": true,
+   "has_m6g.large": true,
+   "has_m6a.large": true,
+   "has_t3.large": true,
+   "has_c6i.large": true,
+   "n_db_prefixed": 83,
+   "n_matching_elb_s3_cloudfront": 0
+  },
+  "openapi_paths": [
+   "/",
+   "/v1/cloud/instance",
+   "/v1/cloud/instance/all_instances",
+   "/v1/cloud/instance/all_providers",
+   "/v1/cloud/instance/instance_config",
+   "/v1/component/all",
+   "/v1/component/case",
+   "/v1/component/case/archetype",
+   "/v1/component/case/archetype_config",
+   "/v1/component/cpu",
+   "/v1/component/cpu/archetype",
+   "/v1/component/cpu/archetype_config",
+   "/v1/component/gpu",
+   "/v1/component/gpu/archetype",
+   "/v1/component/gpu/archetype_config",
+   "/v1/component/hdd",
+   "/v1/component/hdd/archetype",
+   "/v1/component/hdd/archetype_config",
+   "/v1/component/motherboard",
+   "/v1/component/motherboard/archetype",
+   "/v1/component/motherboard/archetype_config",
+   "/v1/component/power_supply",
+   "/v1/component/power_supply/archetype",
+   "/v1/component/power_supply/archetype_config",
+   "/v1/component/ram",
+   "/v1/component/ram/archetype",
+   "/v1/component/ram/archetype_config",
+   "/v1/component/ssd",
+   "/v1/component/ssd/archetype",
+   "/v1/component/ssd/archetype_config",
+   "/v1/consumption_profile/cpu",
+   "/v1/iot/iot_device",
+   "/v1/iot/iot_device/archetype_config",
+   "/v1/iot/iot_device/archetypes",
+   "/v1/peripheral/all",
+   "/v1/peripheral/external_hdd",
+   "/v1/peripheral/external_hdd/archetype_config",
+   "/v1/peripheral/external_hdd/archetypes",
+   "/v1/peripheral/external_ssd",
+   "/v1/peripheral/external_ssd/archetype_config",
+   "/v1/peripheral/external_ssd/archetypes",
+   "/v1/peripheral/monitor",
+   "/v1/peripheral/monitor/archetype_config",
+   "/v1/peripheral/monitor/archetypes",
+   "/v1/peripheral/usb_stick",
+   "/v1/peripheral/usb_stick/archetype_config",
+   "/v1/peripheral/usb_stick/archetypes",
+   "/v1/peripheral/vr_controller",
+   "/v1/peripheral/vr_controller/archetype_config",
+   "/v1/peripheral/vr_controller/archetypes",
+   "/v1/server/",
+   "/v1/server/archetype_config",
+   "/v1/server/archetypes",
+   "/v1/terminal/all",
+   "/v1/terminal/box",
+   "/v1/terminal/box/archetype_config",
+   "/v1/terminal/box/archetypes",
+   "/v1/terminal/desktop",
+   "/v1/terminal/desktop/archetype_config",
+   "/v1/terminal/desktop/archetypes",
+   "/v1/terminal/laptop",
+   "/v1/terminal/laptop/archetype_config",
+   "/v1/terminal/laptop/archetypes",
+   "/v1/terminal/smartphone",
+   "/v1/terminal/smartphone/archetype_config",
+   "/v1/terminal/smartphone/archetypes",
+   "/v1/terminal/tablet",
+   "/v1/terminal/tablet/archetype_config",
+   "/v1/terminal/tablet/archetypes",
+   "/v1/terminal/television",
+   "/v1/terminal/television/archetype_config",
+   "/v1/terminal/television/archetypes",
+   "/v1/terminal/vr_headset",
+   "/v1/terminal/vr_headset/archetype_config",
+   "/v1/terminal/vr_headset/archetypes",
+   "/v1/utils/case_type",
+   "/v1/utils/cloud_regions",
+   "/v1/utils/country_code",
+   "/v1/utils/cpu_family",
+   "/v1/utils/cpu_model_range",
+   "/v1/utils/cpu_name",
+   "/v1/utils/gpu_name",
+   "/v1/utils/impact_criteria",
+   "/v1/utils/name_to_cpu",
+   "/v1/utils/name_to_gpu",
+   "/v1/utils/ram_manufacturer",
+   "/v1/utils/ssd_manufacturer",
+   "/v1/utils/version"
+  ],
+  "openapi_paths_matching_managed_services": [],
+  "scenarios": {
+   "baseline_m6i_large_USA": {
+    "attempts": [
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 0.2498,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":3.6,\"min\":2.094,\"max\":6.226,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":35.0,\"min\":31.21,\"max\":41.62}}}}"
+     }
+    ],
+    "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 20,
+    "first_call_s": 0.2498,
+    "median_s": 0.1741,
+    "max_s": 0.2498,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 35.0,
+      "min": 31.21,
+      "max": 41.62
+     },
+     "embedded": {
+      "value": 3.6,
+      "min": 2.094,
+      "max": 6.226
+     },
+     "total_value": 38.6,
+     "total_min": 33.304,
+     "total_max": 47.846
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 3.6,
+        "min": 2.094,
+        "max": 6.226,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 35.0,
+        "min": 31.21,
+        "max": 41.62
+       }
+      }
+     }
+    }
+   },
+   "instance_switch_m6g_large_USA": {
+    "attempts": [
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 0.2379,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":4.6,\"min\":2.627,\"max\":7.431,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":19.5,\"min\":17.58,\"max\":23.43}}}}"
+     }
+    ],
+    "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 20,
+    "first_call_s": 0.2379,
+    "median_s": 0.1943,
+    "max_s": 0.2719,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 19.5,
+      "min": 17.58,
+      "max": 23.43
+     },
+     "embedded": {
+      "value": 4.6,
+      "min": 2.627,
+      "max": 7.431
+     },
+     "total_value": 24.1,
+     "total_min": 20.206999999999997,
+     "total_max": 30.861
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 4.6,
+        "min": 2.627,
+        "max": 7.431,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 19.5,
+        "min": 17.58,
+        "max": 23.43
+       }
+      }
+     }
+    }
+   },
+   "region_switch_m6i_large_SWE": {
+    "attempts": [
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 0.1857,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":3.6,\"min\":2.094,\"max\":6.226,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":3.7,\"min\":3.375,\"max\":4.499}}}}"
+     }
+    ],
+    "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 20,
+    "first_call_s": 0.1857,
+    "median_s": 0.1654,
+    "max_s": 0.2174,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 3.7,
+      "min": 3.375,
+      "max": 4.499
+     },
+     "embedded": {
+      "value": 3.6,
+      "min": 2.094,
+      "max": 6.226
+     },
+     "total_value": 7.300000000000001,
+     "total_min": 5.468999999999999,
+     "total_max": 10.725
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 3.6,
+        "min": 2.094,
+        "max": 6.226,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 3.7,
+        "min": 3.375,
+        "max": 4.499
+       }
+      }
+     }
+    }
+   }
+  },
+  "probes": {
+   "rds_class_db.m6i.large": {
+    "attempts": [
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 0.2597,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":4.6,\"min\":2.627,\"max\":7.431,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":19.5,\"min\":17.58,\"max\":23.43}}},\"warnings\":[\"Instance 'db.m6i.large' not found; using closest match '"
+     }
+    ],
+    "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 1,
+    "first_call_s": 0.2597,
+    "median_s": 0.2597,
+    "max_s": 0.2597,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 19.5,
+      "min": 17.58,
+      "max": 23.43
+     },
+     "embedded": {
+      "value": 4.6,
+      "min": 2.627,
+      "max": 7.431
+     },
+     "total_value": 24.1,
+     "total_min": 20.206999999999997,
+     "total_max": 30.861
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 4.6,
+        "min": 2.627,
+        "max": 7.431,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 19.5,
+        "min": 17.58,
+        "max": 23.43
+       }
+      }
+     },
+     "warnings": [
+      "Instance 'db.m6i.large' not found; using closest match 'db.m6g.large' (fuzzy match)"
+     ]
+    }
+   },
+   "rds_multi_az_flag": {
+    "attempts": [
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 0.3923,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":3.6,\"min\":2.094,\"max\":6.226,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":35.0,\"min\":31.21,\"max\":41.62}}}}"
+     }
+    ],
+    "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 1,
+    "first_call_s": 0.3923,
+    "median_s": 0.3923,
+    "max_s": 0.3923,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 35.0,
+      "min": 31.21,
+      "max": 41.62
+     },
+     "embedded": {
+      "value": 3.6,
+      "min": 2.094,
+      "max": 6.226
+     },
+     "total_value": 38.6,
+     "total_min": 33.304,
+     "total_max": 47.846
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 3.6,
+        "min": 2.094,
+        "max": 6.226,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 35.0,
+        "min": 31.21,
+        "max": 41.62
+       }
+      }
+     }
+    }
+   },
+   "alb_as_instance": {
+    "attempts": [
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 0.1005,
+      "body_head": "{\"detail\":\"application-load-balancer at aws not found\"}"
+     },
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 0.023,
+      "body_head": "{\"detail\":\"Not Found\"}"
+     }
+    ],
+    "status": 404
+   },
+   "s3_class_as_instance": {
+    "attempts": [
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 0.0856,
+      "body_head": "{\"detail\":\"s3.standard_ia at aws not found\"}"
+     },
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 0.0103,
+      "body_head": "{\"detail\":\"Not Found\"}"
+     }
+    ],
+    "status": 404
+   },
+   "cloudfront_as_instance": {
+    "attempts": [
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 0.0232,
+      "body_head": "{\"detail\":\"cloudfront at aws not found\"}"
+     },
+     {
+      "url": "http://127.0.0.1:5057/v1/cloud/?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 0.0084,
+      "body_head": "{\"detail\":\"Not Found\"}"
+     }
+    ],
+    "status": 404
+   }
+  }
+ },
+ "public_demo": {
+  "GET /v1/utils/version": {
+   "status": 200,
+   "body_head": "\"2.6.0\""
+  },
+  "GET /v1/cloud/instance/all_providers": {
+   "status": 200,
+   "body_head": "[\"aws\",\"azure\",\"gcp\",\"ovhcloud\",\"scaleway\"]"
+  },
+  "aws_instance_catalogue": {
+   "status": 200,
+   "n": 1479,
+   "has_m6i.large": true,
+   "has_m6g.large": true,
+   "has_m6a.large": true,
+   "has_t3.large": true,
+   "has_c6i.large": true,
+   "n_db_prefixed": 83,
+   "n_matching_elb_s3_cloudfront": 0
+  },
+  "openapi_paths": [
+   "/",
+   "/v1/cloud/instance",
+   "/v1/cloud/instance/all_instances",
+   "/v1/cloud/instance/all_providers",
+   "/v1/cloud/instance/instance_config",
+   "/v1/component/all",
+   "/v1/component/case",
+   "/v1/component/case/archetype",
+   "/v1/component/case/archetype_config",
+   "/v1/component/cpu",
+   "/v1/component/cpu/archetype",
+   "/v1/component/cpu/archetype_config",
+   "/v1/component/gpu",
+   "/v1/component/gpu/archetype",
+   "/v1/component/gpu/archetype_config",
+   "/v1/component/hdd",
+   "/v1/component/hdd/archetype",
+   "/v1/component/hdd/archetype_config",
+   "/v1/component/motherboard",
+   "/v1/component/motherboard/archetype",
+   "/v1/component/motherboard/archetype_config",
+   "/v1/component/power_supply",
+   "/v1/component/power_supply/archetype",
+   "/v1/component/power_supply/archetype_config",
+   "/v1/component/ram",
+   "/v1/component/ram/archetype",
+   "/v1/component/ram/archetype_config",
+   "/v1/component/ssd",
+   "/v1/component/ssd/archetype",
+   "/v1/component/ssd/archetype_config",
+   "/v1/consumption_profile/cpu",
+   "/v1/iot/iot_device",
+   "/v1/iot/iot_device/archetype_config",
+   "/v1/iot/iot_device/archetypes",
+   "/v1/peripheral/all",
+   "/v1/peripheral/external_hdd",
+   "/v1/peripheral/external_hdd/archetype_config",
+   "/v1/peripheral/external_hdd/archetypes",
+   "/v1/peripheral/external_ssd",
+   "/v1/peripheral/external_ssd/archetype_config",
+   "/v1/peripheral/external_ssd/archetypes",
+   "/v1/peripheral/monitor",
+   "/v1/peripheral/monitor/archetype_config",
+   "/v1/peripheral/monitor/archetypes",
+   "/v1/peripheral/usb_stick",
+   "/v1/peripheral/usb_stick/archetype_config",
+   "/v1/peripheral/usb_stick/archetypes",
+   "/v1/peripheral/vr_controller",
+   "/v1/peripheral/vr_controller/archetype_config",
+   "/v1/peripheral/vr_controller/archetypes",
+   "/v1/server/",
+   "/v1/server/archetype_config",
+   "/v1/server/archetypes",
+   "/v1/terminal/all",
+   "/v1/terminal/box",
+   "/v1/terminal/box/archetype_config",
+   "/v1/terminal/box/archetypes",
+   "/v1/terminal/desktop",
+   "/v1/terminal/desktop/archetype_config",
+   "/v1/terminal/desktop/archetypes",
+   "/v1/terminal/laptop",
+   "/v1/terminal/laptop/archetype_config",
+   "/v1/terminal/laptop/archetypes",
+   "/v1/terminal/smartphone",
+   "/v1/terminal/smartphone/archetype_config",
+   "/v1/terminal/smartphone/archetypes",
+   "/v1/terminal/tablet",
+   "/v1/terminal/tablet/archetype_config",
+   "/v1/terminal/tablet/archetypes",
+   "/v1/terminal/television",
+   "/v1/terminal/television/archetype_config",
+   "/v1/terminal/television/archetypes",
+   "/v1/terminal/vr_headset",
+   "/v1/terminal/vr_headset/archetype_config",
+   "/v1/terminal/vr_headset/archetypes",
+   "/v1/utils/case_type",
+   "/v1/utils/cloud_regions",
+   "/v1/utils/country_code",
+   "/v1/utils/cpu_family",
+   "/v1/utils/cpu_model_range",
+   "/v1/utils/cpu_name",
+   "/v1/utils/gpu_name",
+   "/v1/utils/impact_criteria",
+   "/v1/utils/name_to_cpu",
+   "/v1/utils/name_to_gpu",
+   "/v1/utils/ram_manufacturer",
+   "/v1/utils/ssd_manufacturer",
+   "/v1/utils/version"
+  ],
+  "openapi_paths_matching_managed_services": [],
+  "scenarios": {
+   "baseline_m6i_large_USA": {
+    "attempts": [
+     {
+      "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 3.6416,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":3.6,\"min\":2.094,\"max\":6.226,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":35.0,\"min\":31.21,\"max\":41.62}}}}"
+     }
+    ],
+    "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 5,
+    "first_call_s": 3.6416,
+    "median_s": 3.7459,
+    "max_s": 6.7201,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 35.0,
+      "min": 31.21,
+      "max": 41.62
+     },
+     "embedded": {
+      "value": 3.6,
+      "min": 2.094,
+      "max": 6.226
+     },
+     "total_value": 38.6,
+     "total_min": 33.304,
+     "total_max": 47.846
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 3.6,
+        "min": 2.094,
+        "max": 6.226,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 35.0,
+        "min": 31.21,
+        "max": 41.62
+       }
+      }
+     }
+    }
+   },
+   "instance_switch_m6g_large_USA": {
+    "attempts": [
+     {
+      "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 4.0233,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":4.6,\"min\":2.627,\"max\":7.431,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":19.5,\"min\":17.58,\"max\":23.43}}}}"
+     }
+    ],
+    "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 5,
+    "first_call_s": 4.0233,
+    "median_s": 3.5135,
+    "max_s": 29.6324,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 19.5,
+      "min": 17.58,
+      "max": 23.43
+     },
+     "embedded": {
+      "value": 4.6,
+      "min": 2.627,
+      "max": 7.431
+     },
+     "total_value": 24.1,
+     "total_min": 20.206999999999997,
+     "total_max": 30.861
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 4.6,
+        "min": 2.627,
+        "max": 7.431,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 19.5,
+        "min": 17.58,
+        "max": 23.43
+       }
+      }
+     }
+    }
+   },
+   "region_switch_m6i_large_SWE": {
+    "attempts": [
+     {
+      "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 2.9314,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":3.6,\"min\":2.094,\"max\":6.226,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":3.7,\"min\":3.375,\"max\":4.499}}}}"
+     }
+    ],
+    "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 5,
+    "first_call_s": 2.9314,
+    "median_s": 2.9314,
+    "max_s": 3.2709,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 3.7,
+      "min": 3.375,
+      "max": 4.499
+     },
+     "embedded": {
+      "value": 3.6,
+      "min": 2.094,
+      "max": 6.226
+     },
+     "total_value": 7.300000000000001,
+     "total_min": 5.468999999999999,
+     "total_max": 10.725
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 3.6,
+        "min": 2.094,
+        "max": 6.226,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 3.7,
+        "min": 3.375,
+        "max": 4.499
+       }
+      }
+     }
+    }
+   }
+  },
+  "probes": {
+   "rds_class_db.m6i.large": {
+    "attempts": [
+     {
+      "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 5.8834,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":4.6,\"min\":2.627,\"max\":7.431,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":19.5,\"min\":17.58,\"max\":23.43}}},\"warnings\":[\"Instance 'db.m6i.large' not found; using closest match '"
+     }
+    ],
+    "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 1,
+    "first_call_s": 5.8834,
+    "median_s": 5.8834,
+    "max_s": 5.8834,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 19.5,
+      "min": 17.58,
+      "max": 23.43
+     },
+     "embedded": {
+      "value": 4.6,
+      "min": 2.627,
+      "max": 7.431
+     },
+     "total_value": 24.1,
+     "total_min": 20.206999999999997,
+     "total_max": 30.861
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 4.6,
+        "min": 2.627,
+        "max": 7.431,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 19.5,
+        "min": 17.58,
+        "max": 23.43
+       }
+      }
+     },
+     "warnings": [
+      "Instance 'db.m6i.large' not found; using closest match 'db.m6g.large' (fuzzy match)"
+     ]
+    }
+   },
+   "rds_multi_az_flag": {
+    "attempts": [
+     {
+      "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 200,
+      "elapsed_s": 3.7739,
+      "body_head": "{\"impacts\":{\"gwp\":{\"unit\":\"kgCO2eq\",\"description\":\"Total climate change\",\"embedded\":{\"value\":3.6,\"min\":2.094,\"max\":6.226,\"warnings\":[\"End of life is not included in the calculation\"]},\"use\":{\"value\":35.0,\"min\":31.21,\"max\":41.62}}}}"
+     }
+    ],
+    "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+    "status": 200,
+    "n_calls": 1,
+    "first_call_s": 3.7739,
+    "median_s": 3.7739,
+    "max_s": 3.7739,
+    "gwp_kgco2e": {
+     "unit": "kgCO2eq",
+     "use": {
+      "value": 35.0,
+      "min": 31.21,
+      "max": 41.62
+     },
+     "embedded": {
+      "value": 3.6,
+      "min": 2.094,
+      "max": 6.226
+     },
+     "total_value": 38.6,
+     "total_min": 33.304,
+     "total_max": 47.846
+    },
+    "raw_response": {
+     "impacts": {
+      "gwp": {
+       "unit": "kgCO2eq",
+       "description": "Total climate change",
+       "embedded": {
+        "value": 3.6,
+        "min": 2.094,
+        "max": 6.226,
+        "warnings": [
+         "End of life is not included in the calculation"
+        ]
+       },
+       "use": {
+        "value": 35.0,
+        "min": 31.21,
+        "max": 41.62
+       }
+      }
+     }
+    }
+   },
+   "alb_as_instance": {
+    "attempts": [
+     {
+      "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 3.3807,
+      "body_head": "{\"detail\":\"application-load-balancer at aws not found\"}"
+     },
+     {
+      "url": "https://api.boavizta.org/v1/cloud/?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 2.7968,
+      "body_head": "{\"detail\":\"Not Found\"}"
+     }
+    ],
+    "status": 404
+   },
+   "s3_class_as_instance": {
+    "attempts": [
+     {
+      "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 3.0685,
+      "body_head": "{\"detail\":\"s3.standard_ia at aws not found\"}"
+     },
+     {
+      "url": "https://api.boavizta.org/v1/cloud/?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 3.7955,
+      "body_head": "{\"detail\":\"Not Found\"}"
+     }
+    ],
+    "status": 404
+   },
+   "cloudfront_as_instance": {
+    "attempts": [
+     {
+      "url": "https://api.boavizta.org/v1/cloud/instance?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 3.7942,
+      "body_head": "{\"detail\":\"cloudfront at aws not found\"}"
+     },
+     {
+      "url": "https://api.boavizta.org/v1/cloud/?verbose=false&criteria=gwp&duration=8760",
+      "status": 404,
+      "elapsed_s": 3.8594,
+      "body_head": "{\"detail\":\"Not Found\"}"
+     }
+    ],
+    "status": 404
+   }
+  }
+ }
+}

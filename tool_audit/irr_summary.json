@@ -1,0 +1,38 @@
+{
+  "n_cells": {
+    "criterion": 148,
+    "matrix": 147,
+    "total": 295
+  },
+  "criterion_cells": {
+    "n_agree": 128,
+    "exact_agreement": 0.865,
+    "ordinal_012_n": 121,
+    "ordinal_percent_agreement": 0.884,
+    "weighted_kappa_linear": 0.823,
+    "weighted_kappa_linear_ci95": [
+      0.719,
+      0.909
+    ],
+    "weighted_kappa_quadratic": 0.857,
+    "unweighted_kappa_012": 0.8,
+    "na_coder1": 21,
+    "na_coder2": 21
+  },
+  "decision_matrix_cells": {
+    "n_agree": 83,
+    "exact_agreement": 0.565,
+    "unweighted_kappa_5code": 0.419
+  },
+  "derived_C8_primary_19_modes": {
+    "n_modes": 19,
+    "n_agree": 6,
+    "exact_agreement": 0.316,
+    "design_time_carbon_modes_reaching_C8_eq_2": 0
+  },
+  "adjudication": {
+    "total_disagreements": 84,
+    "resolved_toward_coder1": 70,
+    "resolved_toward_coder2": 14
+  }
+}

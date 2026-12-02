@@ -1,0 +1,16 @@
+instance_type,bz_embedded_kg_per_year,bz_emb_min,bz_emb_max,bz_use_default_kg
+m6i.large,3.6,2.094,6.226,40.0
+m6i.xlarge,7.3,4.189,12.45,70.0
+m6i.2xlarge,15.0,8.377,24.9,140.0
+m6a.large,3.3,1.917,5.824,20.0
+m6a.xlarge,6.6,3.834,11.65,40.0
+m6a.2xlarge,13.0,7.668,23.3,80.0
+m6g.large,4.6,2.627,7.431,20.0
+m6g.xlarge,9.2,5.253,14.86,40.0
+m6g.2xlarge,18.0,10.51,29.73,80.0
+t3.large,4.0,2.32,6.676,40.0
+t3.xlarge,8.0,4.64,13.35,80.0
+t3.2xlarge,16.0,9.28,26.7,150.0
+c6i.large,2.3,1.368,3.77,30.0
+c6i.xlarge,4.7,2.736,7.541,70.0
+c6i.2xlarge,9.4,5.472,15.08,130.0

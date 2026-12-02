@@ -1,0 +1,22 @@
+{
+  "HA.USE.150.LB_CCF~LB_G25": {
+    "tau_b": 0.763608,
+    "reversal_share_untied": 0.118196
+  },
+  "HA.USE.150.LB_CCF~LB_BZ": {
+    "tau_b": 0.861681,
+    "reversal_share_untied": 0.069116
+  },
+  "HA.USE.150.LB_CCF~MB_AMZ": {
+    "tau_b": 0.454042,
+    "reversal_share_untied": 0.272258
+  },
+  "HA.USE.150.LB_CCF~MB_RES_ALL": {
+    "tau_b": 0.667971,
+    "reversal_share_untied": 0.166014
+  },
+  "HA.USE.150.cost~LB_CCF": {
+    "tau_b": 0.284304,
+    "reversal_share_untied": 0.357811
+  }
+}

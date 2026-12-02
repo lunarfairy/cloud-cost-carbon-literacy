@@ -1,0 +1,10 @@
+scenario,change,n_families,n_changed,n_lower,share_changed,share_lower,share_higher,mean_change,median_abs_change_if_changed,max_drop,pct_ratio_max_drop
+USE,od->commit1y,12240,175,175,0.0143,0.0143,0.0,-0.0058,0.2255,-1.3213,-73.3
+USE,od->spot,12240,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+USE,commit1y->spot,12240,175,0,0.0143,0.0,0.0143,0.0058,0.2255,0.0,0.0
+WEU,od->commit1y,12240,115,115,0.0094,0.0094,0.0,-0.0036,0.2255,-1.4431,-76.4
+WEU,od->spot,12240,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+WEU,commit1y->spot,12240,115,0,0.0094,0.0,0.0094,0.0036,0.2255,0.0,0.0
+AU,od->commit1y,3600,88,88,0.0244,0.0244,0.0,-0.0011,0.0516,-0.1526,-14.2
+AU,od->spot,3600,0,0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+AU,commit1y->spot,3600,88,0,0.0244,0.0,0.0244,0.0011,0.0516,0.0,0.0

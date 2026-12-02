@@ -1,0 +1,574 @@
+{
+ "base": {
+  "inputs": {
+   "decisions": {
+    "region": "ap-southeast-2",
+    "web": "m6i.large",
+    "policy": "static",
+    "purchase": "od",
+    "db": "db.m6i.xlarge",
+    "az": "Multi-AZ",
+    "s3": "std",
+    "cdn": 0
+   },
+   "scenario": "AU",
+   "threshold_ms": "150",
+   "availability": "HA"
+  },
+  "central": {
+   "cost_usd": {
+    "cost_web": 6307.2,
+    "cost_db": 8986.08,
+    "cost_s3": 604.3183426367916,
+    "cost_alb": 442.9358480272607,
+    "cost_egress": 3029.3198343884656,
+    "total": 19369.85402505252,
+    "total_if_free_allowances_exhausted": 19506.654025052518
+   },
+   "carbon_kg": {
+    "LB_CCF": {
+     "total": 273.4404117620635,
+     "operational": 203.57869301206347,
+     "embodied": 69.86171875000002,
+     "components": {
+      "op_web": 99.634445455974,
+      "op_db": 57.56152938016945,
+      "op_db_storage": 1.38455875152,
+      "op_s3": 44.99815942440001,
+      "emb_web": 41.91703125,
+      "emb_db": 27.9446875
+     }
+    },
+    "LB_BZ": {
+     "total": 232.68082327138467,
+     "operational": 196.48082327138468,
+     "embodied": 36.19999999999999,
+     "components": {
+      "op_web": 96.16064225452914,
+      "op_db": 55.55461877685555,
+      "op_db_storage": 1.3362854400000002,
+      "op_s3": 43.42927680000001,
+      "emb_web": 21.6,
+      "emb_db": 14.6
+     }
+    },
+    "LB_G25": {
+     "total": 234.1828415552148,
+     "operational": 164.3211228052148,
+     "embodied": 69.86171875,
+     "components": {
+      "op_web": 80.42120570265388,
+      "op_db": 46.46151813920094,
+      "op_db_storage": 1.1175641481599998,
+      "op_s3": 36.3208348152,
+      "emb_web": 41.91703125,
+      "emb_db": 27.9446875
+     }
+    },
+    "MB_LIST": {
+     "total": 273.4404117620635,
+     "operational": 203.57869301206347,
+     "embodied": 69.86171875000002,
+     "components": {
+      "op_web": 99.634445455974,
+      "op_db": 57.56152938016945,
+      "op_db_storage": 1.38455875152,
+      "op_s3": 44.99815942440001,
+      "emb_web": 41.91703125,
+      "emb_db": 27.9446875
+     }
+    },
+    "MB_LIST_RES": {
+     "total": 385.63447043615395,
+     "operational": 315.7727516861539,
+     "embodied": 69.86171875000002,
+     "components": {
+      "op_web": 154.5438893376361,
+      "op_db": 89.28420874851784,
+      "op_db_storage": 2.1476015999999998,
+      "op_s3": 69.79705200000001,
+      "emb_web": 41.91703125,
+      "emb_db": 27.9446875
+     }
+    },
+    "MB_RES_ALL": {
+     "total": 385.63447043615395,
+     "operational": 315.7727516861539,
+     "embodied": 69.86171875000002,
+     "components": {
+      "op_web": 154.5438893376361,
+      "op_db": 89.28420874851784,
+      "op_db_storage": 2.1476015999999998,
+      "op_s3": 69.79705200000001,
+      "emb_web": 41.91703125,
+      "emb_db": 27.9446875
+     }
+    },
+    "MB_AMZ": {
+     "total": 69.86171875,
+     "operational": 0.0,
+     "embodied": 69.86171875,
+     "components": {
+      "op_web": 0.0,
+      "op_db": 0.0,
+      "op_db_storage": 0.0,
+      "op_s3": 0.0,
+      "emb_web": 41.91703125,
+      "emb_db": 27.9446875
+     }
+    }
+   },
+   "feasibility": {
+    "price_available": true,
+    "rtt_ms": 5.0,
+    "latency_threshold_ms": "150",
+    "latency_ok": true,
+    "web_peak_utilisation": 0.5499999999999999,
+    "web_capacity_ok": true,
+    "db_peak_utilisation": 0.2,
+    "db_capacity_ok": true,
+    "availability_class": "HA",
+    "availability_ok": true,
+    "spot_peak_capacity_risk": false,
+    "mean_web_instances": 6.0,
+    "max_web_instances": 6,
+    "feasible": true
+   },
+   "kwh_total": 350.8586129846155
+  },
+  "exclusions": [
+   "CDN edge servers, edge network and CloudFront's own electricity and hardware (only the origin-side effect of the CDN is modelled)",
+   "Application Load Balancer electricity and hardware (ALB is priced but has no carbon pathway)",
+   "Internet and inter-region network transmission energy",
+   "End-user devices",
+   "Data-centre construction, cooling hardware and other non-IT embodied emissions beyond the allocated server share",
+   "S3 hardware embodied emissions (S3 has an electricity term only); purchase option and S3 storage class have no carbon pathway",
+   "Consequential (marginal) emissions of moving load; all factors are attributional annual averages",
+   "Market-based columns are stylised limiting scenarios, not provider-reported values",
+   "Tax, support plans, free-tier credits other than the modelled monthly CloudFront/data-transfer allowances"
+  ],
+  "snapshot": {
+   "price_map_publication": {
+    "ec2_us-east-1": "2026-11-04T21:03:05Z",
+    "rds": "2026-10-29T07:06:35Z",
+    "s3": "2026-11-04T17:44:45Z",
+    "cloudfront": "2026-10-19T15:05:00Z",
+    "datatransfer": "2026-11-03T13:31:47Z",
+    "elb": "2026-11-02T10:25:27Z"
+   },
+   "coefficients": "CCF trunk + coefficients repo, Boavizta 2.5.0, Google 2025 (see data/documentary_sources.csv)"
+  },
+  "interval": {
+   "draws": 1000,
+   "seed": 20261130,
+   "level": "5th-95th percentile",
+   "conditional_on": "frozen price snapshot, model structure, model.RANGES",
+   "cost_usd": {
+    "p05": 19369.85402505252,
+    "p50": 19369.85402505252,
+    "p95": 19369.85402505252
+   },
+   "p_capacity_feasible": 1.0,
+   "carbon_kg": {
+    "LB_CCF": {
+     "p05": 218.1454487180072,
+     "p50": 272.2727568512795,
+     "p95": 334.35653920276576
+    },
+    "LB_BZ": {
+     "p05": 188.99361581460658,
+     "p50": 234.87283951685453,
+     "p95": 287.8938621651806
+    },
+    "LB_G25": {
+     "p05": 186.81448273113907,
+     "p50": 233.02317024957011,
+     "p95": 283.7997588194278
+    },
+    "MB_LIST": {
+     "p05": 218.1454487180072,
+     "p50": 272.2727568512795,
+     "p95": 334.35653920276576
+    },
+    "MB_LIST_RES": {
+     "p05": 336.5701750064465,
+     "p50": 387.5847336419384,
+     "p95": 440.2409900987469
+    },
+    "MB_RES_ALL": {
+     "p05": 336.5701750064465,
+     "p50": 387.5847336419384,
+     "p95": 440.2409900987469
+    },
+    "MB_AMZ": {
+     "p05": 38.74506061985684,
+     "p50": 68.91275692726958,
+     "p95": 101.23720448999961
+    }
+   },
+   "operational_kg": {
+    "LB_CCF": {
+     "p05": 160.14118007853838,
+     "p50": 203.68776635176985,
+     "p95": 257.9053532144308
+    },
+    "LB_BZ": {
+     "p05": 155.4423878003009,
+     "p50": 198.19853689012155,
+     "p95": 248.8457157446911
+    },
+    "LB_G25": {
+     "p05": 129.27108093834238,
+     "p50": 163.2063800724863,
+     "p95": 204.4334460699068
+    },
+    "MB_LIST": {
+     "p05": 160.14118007853838,
+     "p50": 203.68776635176985,
+     "p95": 257.9053532144308
+    },
+    "MB_LIST_RES": {
+     "p05": 279.59794520265734,
+     "p50": 317.62188314361697,
+     "p95": 359.4725234468612
+    },
+    "MB_RES_ALL": {
+     "p05": 279.59794520265734,
+     "p50": 317.62188314361697,
+     "p95": 359.4725234468612
+    },
+    "MB_AMZ": {
+     "p05": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    }
+   }
+  }
+ },
+ "revised": {
+  "inputs": {
+   "decisions": {
+    "region": "ap-southeast-2",
+    "web": "m6i.large",
+    "policy": "tt60",
+    "purchase": "commit1y",
+    "db": "db.m6i.large",
+    "az": "Multi-AZ",
+    "s3": "std",
+    "cdn": 1
+   },
+   "scenario": "AU",
+   "threshold_ms": "150",
+   "availability": "HA"
+  },
+  "central": {
+   "cost_usd": {
+    "cost_web": 1792.1592,
+    "cost_db": 3193.801560000001,
+    "cost_s3": 604.3183426367916,
+    "cost_alb": 326.28932781294884,
+    "cost_egress": 2494.947798857767,
+    "total": 8411.516229307508,
+    "total_if_free_allowances_exhausted": 9950.593921194693
+   },
+   "carbon_kg": {
+    "LB_CCF": {
+     "total": 154.78210919945352,
+     "operational": 125.54705342391128,
+     "embodied": 29.235055775542236,
+     "components": {
+      "op_web": 47.85173219872182,
+      "op_db": 31.31260304926946,
+      "op_db_storage": 1.38455875152,
+      "op_s3": 44.99815942440001,
+      "emb_web": 15.262712025542237,
+      "emb_db": 13.97234375
+     }
+    },
+    "LB_BZ": {
+     "total": 136.23472610104525,
+     "operational": 121.16979459419595,
+     "embodied": 15.064931506849305,
+     "components": {
+      "op_web": 46.1833583773404,
+      "op_db": 30.220873976855554,
+      "op_db_storage": 1.3362854400000002,
+      "op_s3": 43.42927680000001,
+      "emb_web": 7.864931506849316,
+      "emb_db": 7.2
+     }
+    },
+    "LB_G25": {
+     "total": 130.57195149026674,
+     "operational": 101.3368957147245,
+     "embodied": 29.235055775542236,
+     "components": {
+      "op_web": 38.624132254363566,
+      "op_db": 25.274364497000942,
+      "op_db_storage": 1.1175641481599998,
+      "op_s3": 36.3208348152,
+      "emb_web": 15.262712025542237,
+      "emb_db": 13.97234375
+     }
+    },
+    "MB_LIST": {
+     "total": 154.78210919945352,
+     "operational": 125.54705342391128,
+     "embodied": 29.235055775542236,
+     "components": {
+      "op_web": 47.85173219872182,
+      "op_db": 31.31260304926946,
+      "op_db_storage": 1.38455875152,
+      "op_s3": 44.99815942440001,
+      "emb_web": 15.262712025542237,
+      "emb_db": 13.97234375
+     }
+    },
+    "MB_LIST_RES": {
+     "total": 223.97222565907143,
+     "operational": 194.7371698835292,
+     "embodied": 29.235055775542236,
+     "components": {
+      "op_web": 74.22325453501135,
+      "op_db": 48.569261748517846,
+      "op_db_storage": 2.1476015999999998,
+      "op_s3": 69.79705200000001,
+      "emb_web": 15.262712025542237,
+      "emb_db": 13.97234375
+     }
+    },
+    "MB_RES_ALL": {
+     "total": 223.97222565907143,
+     "operational": 194.7371698835292,
+     "embodied": 29.235055775542236,
+     "components": {
+      "op_web": 74.22325453501135,
+      "op_db": 48.569261748517846,
+      "op_db_storage": 2.1476015999999998,
+      "op_s3": 69.79705200000001,
+      "emb_web": 15.262712025542237,
+      "emb_db": 13.97234375
+     }
+    },
+    "MB_AMZ": {
+     "total": 29.235055775542236,
+     "operational": 0.0,
+     "embodied": 29.235055775542236,
+     "components": {
+      "op_web": 0.0,
+      "op_db": 0.0,
+      "op_db_storage": 0.0,
+      "op_s3": 0.0,
+      "emb_web": 15.262712025542237,
+      "emb_db": 13.97234375
+     }
+    }
+   },
+   "feasibility": {
+    "price_available": true,
+    "rtt_ms": 5.0,
+    "latency_threshold_ms": "150",
+    "latency_ok": true,
+    "web_peak_utilisation": 0.5998205980162689,
+    "web_capacity_ok": true,
+    "db_peak_utilisation": 0.4,
+    "db_capacity_ok": true,
+    "availability_class": "HA",
+    "availability_ok": true,
+    "spot_peak_capacity_risk": false,
+    "mean_web_instances": 2.184703196347032,
+    "max_web_instances": 6,
+    "feasible": true
+   },
+   "kwh_total": 216.37463320392132
+  },
+  "exclusions": [
+   "CDN edge servers, edge network and CloudFront's own electricity and hardware (only the origin-side effect of the CDN is modelled)",
+   "Application Load Balancer electricity and hardware (ALB is priced but has no carbon pathway)",
+   "Internet and inter-region network transmission energy",
+   "End-user devices",
+   "Data-centre construction, cooling hardware and other non-IT embodied emissions beyond the allocated server share",
+   "S3 hardware embodied emissions (S3 has an electricity term only); purchase option and S3 storage class have no carbon pathway",
+   "Consequential (marginal) emissions of moving load; all factors are attributional annual averages",
+   "Market-based columns are stylised limiting scenarios, not provider-reported values",
+   "Tax, support plans, free-tier credits other than the modelled monthly CloudFront/data-transfer allowances"
+  ],
+  "snapshot": {
+   "price_map_publication": {
+    "ec2_us-east-1": "2026-11-04T21:03:05Z",
+    "rds": "2026-10-29T07:06:35Z",
+    "s3": "2026-11-04T17:44:45Z",
+    "cloudfront": "2026-10-19T15:05:00Z",
+    "datatransfer": "2026-11-03T13:31:47Z",
+    "elb": "2026-11-02T10:25:27Z"
+   },
+   "coefficients": "CCF trunk + coefficients repo, Boavizta 2.5.0, Google 2025 (see data/documentary_sources.csv)"
+  },
+  "interval": {
+   "draws": 1000,
+   "seed": 20261130,
+   "level": "5th-95th percentile",
+   "conditional_on": "frozen price snapshot, model structure, model.RANGES",
+   "cost_usd": {
+    "p05": 8224.554639910799,
+    "p50": 8406.42663688838,
+    "p95": 8613.492483460746
+   },
+   "p_capacity_feasible": 1.0,
+   "carbon_kg": {
+    "LB_CCF": {
+     "p05": 126.41773342936096,
+     "p50": 154.86410220706932,
+     "p95": 188.87413267147056
+    },
+    "LB_BZ": {
+     "p05": 111.95927076318794,
+     "p50": 137.42217906323003,
+     "p95": 168.07464694841826
+    },
+    "LB_G25": {
+     "p05": 106.25162058013835,
+     "p50": 129.9054725423342,
+     "p95": 157.950925211598
+    },
+    "MB_LIST": {
+     "p05": 126.41773342936096,
+     "p50": 154.86410220706932,
+     "p95": 188.87413267147056
+    },
+    "MB_LIST_RES": {
+     "p05": 201.83415538146363,
+     "p50": 225.7760214294778,
+     "p95": 251.46904550026463
+    },
+    "MB_RES_ALL": {
+     "p05": 201.83415538146363,
+     "p50": 225.7760214294778,
+     "p95": 251.46904550026463
+    },
+    "MB_AMZ": {
+     "p05": 16.215847273509226,
+     "p50": 28.83616387998692,
+     "p95": 42.37441856304341
+    }
+   },
+   "operational_kg": {
+    "LB_CCF": {
+     "p05": 100.72365312255535,
+     "p50": 125.92547575362487,
+     "p95": 155.7865579964445
+    },
+    "LB_BZ": {
+     "p05": 97.4697611843949,
+     "p50": 122.76069363800048,
+     "p95": 151.62083714855606
+    },
+    "LB_G25": {
+     "p05": 81.01340579774845,
+     "p50": 100.96500009875382,
+     "p95": 124.3013301625063
+    },
+    "MB_LIST": {
+     "p05": 100.72365312255535,
+     "p50": 125.92547575362487,
+     "p95": 155.7865579964445
+    },
+    "MB_LIST_RES": {
+     "p05": 176.77636910750238,
+     "p50": 196.88514408225058,
+     "p95": 218.42342993052205
+    },
+    "MB_RES_ALL": {
+     "p05": 176.77636910750238,
+     "p50": 196.88514408225058,
+     "p95": 218.42342993052205
+    },
+    "MB_AMZ": {
+     "p05": 0.0,
+     "p50": 0.0,
+     "p95": 0.0
+    }
+   }
+  }
+ },
+ "change": {
+  "cost_pct": -56.57418884815421,
+  "carbon_pct": {
+   "LB_CCF": -43.39457426865694,
+   "LB_BZ": -41.449955271067005,
+   "LB_G25": -44.24358735117622,
+   "MB_LIST": -43.39457426865694,
+   "MB_LIST_RES": -41.921108503148574,
+   "MB_RES_ALL": -41.921108503148574,
+   "MB_AMZ": -58.15296803652967
+  },
+  "operational_pp": {
+   "LB_CCF": -28.536981452489947,
+   "LB_BZ": -32.3666676171893,
+   "LB_G25": -26.89532105435662,
+   "MB_LIST": -28.536981452489947,
+   "MB_LIST_RES": -31.3860899586422,
+   "MB_RES_ALL": -31.3860899586422,
+   "MB_AMZ": 0.0
+  },
+  "embodied_pp": {
+   "LB_CCF": -14.857592816166992,
+   "LB_BZ": -9.083287653877704,
+   "LB_G25": -17.348266296819595,
+   "MB_LIST": -14.857592816166992,
+   "MB_LIST_RES": -10.535018544506379,
+   "MB_RES_ALL": -10.535018544506379,
+   "MB_AMZ": -58.15296803652968
+  },
+  "interval": {
+   "cost_pct": {
+    "p05": -57.53940825122713,
+    "p50": -56.600464691082834,
+    "p95": -55.531453813125005,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_LB_CCF": {
+    "p05": -45.798491958008846,
+    "p50": -43.243908076765706,
+    "p95": -40.122307113600314,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_LB_BZ": {
+    "p05": -44.00709553470636,
+    "p50": -41.36272444230745,
+    "p95": -38.118598160728844,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_LB_G25": {
+    "p05": -46.72282584624199,
+    "p50": -44.11420052450711,
+    "p95": -41.0024970748574,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_MB_LIST": {
+    "p05": -45.798491958008846,
+    "p50": -43.243908076765706,
+    "p95": -40.122307113600314,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_MB_LIST_RES": {
+    "p05": -44.296568993105815,
+    "p50": -41.74688513141133,
+    "p95": -38.84957747140732,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_MB_RES_ALL": {
+    "p05": -44.296568993105815,
+    "p50": -41.74688513141133,
+    "p95": -38.84957747140732,
+    "p_reduction": 1.0
+   },
+   "carbon_pct_MB_AMZ": {
+    "p05": -58.17579908675798,
+    "p50": -58.13527397260275,
+    "p95": -58.089041095890416,
+    "p_reduction": 1.0
+   }
+  }
+ }
+}

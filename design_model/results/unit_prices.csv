@@ -1,0 +1,1049 @@
+region,item,unit,price,source_file,key
+us-east-1,ec2_od:m6i.large,USD/h,0.096,ec2_ondemand_us-east-1.json,m6i large US East N. Virginia Linux
+us-east-1,ec2_od:m6i.xlarge,USD/h,0.192,ec2_ondemand_us-east-1.json,m6i xlarge US East N. Virginia Linux
+us-east-1,ec2_od:m6i.2xlarge,USD/h,0.384,ec2_ondemand_us-east-1.json,m6i 2xlarge US East N. Virginia Linux
+us-east-1,ec2_od:m6a.large,USD/h,0.0864,ec2_ondemand_us-east-1.json,m6a large US East N. Virginia Linux
+us-east-1,ec2_od:m6a.xlarge,USD/h,0.1728,ec2_ondemand_us-east-1.json,m6a xlarge US East N. Virginia Linux
+us-east-1,ec2_od:m6a.2xlarge,USD/h,0.3456,ec2_ondemand_us-east-1.json,m6a 2xlarge US East N. Virginia Linux
+us-east-1,ec2_od:m6g.large,USD/h,0.077,ec2_ondemand_us-east-1.json,m6g large US East N. Virginia Linux
+us-east-1,ec2_od:m6g.xlarge,USD/h,0.154,ec2_ondemand_us-east-1.json,m6g xlarge US East N. Virginia Linux
+us-east-1,ec2_od:m6g.2xlarge,USD/h,0.308,ec2_ondemand_us-east-1.json,m6g 2xlarge US East N. Virginia Linux
+us-east-1,ec2_od:t3.large,USD/h,0.0832,ec2_ondemand_us-east-1.json,t3 large US East N. Virginia Linux
+us-east-1,ec2_od:t3.xlarge,USD/h,0.1664,ec2_ondemand_us-east-1.json,t3 xlarge US East N. Virginia Linux
+us-east-1,ec2_od:t3.2xlarge,USD/h,0.3328,ec2_ondemand_us-east-1.json,t3 2xlarge US East N. Virginia Linux
+us-east-1,ec2_od:c6i.large,USD/h,0.085,ec2_ondemand_us-east-1.json,c6i large US East N. Virginia Linux
+us-east-1,ec2_od:c6i.xlarge,USD/h,0.17,ec2_ondemand_us-east-1.json,c6i xlarge US East N. Virginia Linux
+us-east-1,ec2_od:c6i.2xlarge,USD/h,0.34,ec2_ondemand_us-east-1.json,c6i 2xlarge US East N. Virginia Linux
+us-east-1,sp_compute_1y_nu:m6i.large,USD/h,0.07053,sp/us-east-1_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:m6i.large,USD/h,0.0635,sp/us-east-1_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:m6i.xlarge,USD/h,0.14106,sp/us-east-1_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:m6i.xlarge,USD/h,0.12701,sp/us-east-1_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.28212,sp/us-east-1_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.25402,sp/us-east-1_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:m6a.large,USD/h,0.06348,sp/us-east-1_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:m6a.large,USD/h,0.05715,sp/us-east-1_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:m6a.xlarge,USD/h,0.12695,sp/us-east-1_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:m6a.xlarge,USD/h,0.11431,sp/us-east-1_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.25391,sp/us-east-1_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.22861,sp/us-east-1_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:m6g.large,USD/h,0.0567,sp/us-east-1_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:m6g.large,USD/h,0.0483,sp/us-east-1_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1134,sp/us-east-1_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:m6g.xlarge,USD/h,0.0966,sp/us-east-1_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.2268,sp/us-east-1_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.1932,sp/us-east-1_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:t3.large,USD/h,0.06,sp/us-east-1_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:t3.large,USD/h,0.0522,sp/us-east-1_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:t3.xlarge,USD/h,0.12,sp/us-east-1_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:t3.xlarge,USD/h,0.1043,sp/us-east-1_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:t3.2xlarge,USD/h,0.2399,sp/us-east-1_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2086,sp/us-east-1_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:c6i.large,USD/h,0.06142,sp/us-east-1_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:c6i.large,USD/h,0.05623,sp/us-east-1_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:c6i.xlarge,USD/h,0.12285,sp/us-east-1_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:c6i.xlarge,USD/h,0.11246,sp/us-east-1_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.2457,sp/us-east-1_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-east-1,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.22491,sp/us-east-1_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,ec2_od:m6i.large,USD/h,0.096,ec2_ondemand_us-west-2.json,m6i large US West Oregon Linux
+us-west-2,ec2_od:m6i.xlarge,USD/h,0.192,ec2_ondemand_us-west-2.json,m6i xlarge US West Oregon Linux
+us-west-2,ec2_od:m6i.2xlarge,USD/h,0.384,ec2_ondemand_us-west-2.json,m6i 2xlarge US West Oregon Linux
+us-west-2,ec2_od:m6a.large,USD/h,0.0864,ec2_ondemand_us-west-2.json,m6a large US West Oregon Linux
+us-west-2,ec2_od:m6a.xlarge,USD/h,0.1728,ec2_ondemand_us-west-2.json,m6a xlarge US West Oregon Linux
+us-west-2,ec2_od:m6a.2xlarge,USD/h,0.3456,ec2_ondemand_us-west-2.json,m6a 2xlarge US West Oregon Linux
+us-west-2,ec2_od:m6g.large,USD/h,0.077,ec2_ondemand_us-west-2.json,m6g large US West Oregon Linux
+us-west-2,ec2_od:m6g.xlarge,USD/h,0.154,ec2_ondemand_us-west-2.json,m6g xlarge US West Oregon Linux
+us-west-2,ec2_od:m6g.2xlarge,USD/h,0.308,ec2_ondemand_us-west-2.json,m6g 2xlarge US West Oregon Linux
+us-west-2,ec2_od:t3.large,USD/h,0.0832,ec2_ondemand_us-west-2.json,t3 large US West Oregon Linux
+us-west-2,ec2_od:t3.xlarge,USD/h,0.1664,ec2_ondemand_us-west-2.json,t3 xlarge US West Oregon Linux
+us-west-2,ec2_od:t3.2xlarge,USD/h,0.3328,ec2_ondemand_us-west-2.json,t3 2xlarge US West Oregon Linux
+us-west-2,ec2_od:c6i.large,USD/h,0.085,ec2_ondemand_us-west-2.json,c6i large US West Oregon Linux
+us-west-2,ec2_od:c6i.xlarge,USD/h,0.17,ec2_ondemand_us-west-2.json,c6i xlarge US West Oregon Linux
+us-west-2,ec2_od:c6i.2xlarge,USD/h,0.34,ec2_ondemand_us-west-2.json,c6i 2xlarge US West Oregon Linux
+us-west-2,sp_compute_1y_nu:m6i.large,USD/h,0.07053,sp/us-west-2_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:m6i.large,USD/h,0.0635,sp/us-west-2_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:m6i.xlarge,USD/h,0.14106,sp/us-west-2_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:m6i.xlarge,USD/h,0.12701,sp/us-west-2_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.28212,sp/us-west-2_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.25402,sp/us-west-2_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:m6a.large,USD/h,0.06348,sp/us-west-2_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:m6a.large,USD/h,0.05715,sp/us-west-2_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:m6a.xlarge,USD/h,0.12695,sp/us-west-2_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:m6a.xlarge,USD/h,0.11431,sp/us-west-2_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.25391,sp/us-west-2_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.22861,sp/us-west-2_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:m6g.large,USD/h,0.0567,sp/us-west-2_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:m6g.large,USD/h,0.0483,sp/us-west-2_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1134,sp/us-west-2_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:m6g.xlarge,USD/h,0.0966,sp/us-west-2_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.2268,sp/us-west-2_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.1932,sp/us-west-2_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:t3.large,USD/h,0.06,sp/us-west-2_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:t3.large,USD/h,0.0522,sp/us-west-2_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:t3.xlarge,USD/h,0.12,sp/us-west-2_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:t3.xlarge,USD/h,0.1043,sp/us-west-2_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:t3.2xlarge,USD/h,0.2399,sp/us-west-2_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2086,sp/us-west-2_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:c6i.large,USD/h,0.06142,sp/us-west-2_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:c6i.large,USD/h,0.05623,sp/us-west-2_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:c6i.xlarge,USD/h,0.12285,sp/us-west-2_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:c6i.xlarge,USD/h,0.11246,sp/us-west-2_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-west-2,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.2457,sp/us-west-2_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+us-west-2,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.22491,sp/us-west-2_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,ec2_od:m6i.large,USD/h,0.107,ec2_ondemand_ca-central-1.json,m6i large Canada Central Linux
+ca-central-1,ec2_od:m6i.xlarge,USD/h,0.214,ec2_ondemand_ca-central-1.json,m6i xlarge Canada Central Linux
+ca-central-1,ec2_od:m6i.2xlarge,USD/h,0.428,ec2_ondemand_ca-central-1.json,m6i 2xlarge Canada Central Linux
+ca-central-1,ec2_od:m6a.large,USD/h,0.0963,ec2_ondemand_ca-central-1.json,m6a large Canada Central Linux
+ca-central-1,ec2_od:m6a.xlarge,USD/h,0.1926,ec2_ondemand_ca-central-1.json,m6a xlarge Canada Central Linux
+ca-central-1,ec2_od:m6a.2xlarge,USD/h,0.3852,ec2_ondemand_ca-central-1.json,m6a 2xlarge Canada Central Linux
+ca-central-1,ec2_od:m6g.large,USD/h,0.0856,ec2_ondemand_ca-central-1.json,m6g large Canada Central Linux
+ca-central-1,ec2_od:m6g.xlarge,USD/h,0.1712,ec2_ondemand_ca-central-1.json,m6g xlarge Canada Central Linux
+ca-central-1,ec2_od:m6g.2xlarge,USD/h,0.3424,ec2_ondemand_ca-central-1.json,m6g 2xlarge Canada Central Linux
+ca-central-1,ec2_od:t3.large,USD/h,0.0928,ec2_ondemand_ca-central-1.json,t3 large Canada Central Linux
+ca-central-1,ec2_od:t3.xlarge,USD/h,0.1856,ec2_ondemand_ca-central-1.json,t3 xlarge Canada Central Linux
+ca-central-1,ec2_od:t3.2xlarge,USD/h,0.3712,ec2_ondemand_ca-central-1.json,t3 2xlarge Canada Central Linux
+ca-central-1,ec2_od:c6i.large,USD/h,0.093,ec2_ondemand_ca-central-1.json,c6i large Canada Central Linux
+ca-central-1,ec2_od:c6i.xlarge,USD/h,0.186,ec2_ondemand_ca-central-1.json,c6i xlarge Canada Central Linux
+ca-central-1,ec2_od:c6i.2xlarge,USD/h,0.372,ec2_ondemand_ca-central-1.json,c6i 2xlarge Canada Central Linux
+ca-central-1,sp_compute_1y_nu:m6i.large,USD/h,0.07822,sp/ca-central-1_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:m6i.large,USD/h,0.07056,sp/ca-central-1_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:m6i.xlarge,USD/h,0.15645,sp/ca-central-1_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:m6i.xlarge,USD/h,0.14112,sp/ca-central-1_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.3129,sp/ca-central-1_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.28224,sp/ca-central-1_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:m6a.large,USD/h,0.0704,sp/ca-central-1_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:m6a.large,USD/h,0.0635,sp/ca-central-1_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:m6a.xlarge,USD/h,0.1408,sp/ca-central-1_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:m6a.xlarge,USD/h,0.12701,sp/ca-central-1_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.28161,sp/ca-central-1_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.25402,sp/ca-central-1_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:m6g.large,USD/h,0.0622,sp/ca-central-1_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:m6g.large,USD/h,0.0539,sp/ca-central-1_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1245,sp/ca-central-1_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:m6g.xlarge,USD/h,0.1079,sp/ca-central-1_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.249,sp/ca-central-1_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.2157,sp/ca-central-1_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:t3.large,USD/h,0.0672,sp/ca-central-1_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:t3.large,USD/h,0.0585,sp/ca-central-1_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:t3.xlarge,USD/h,0.1345,sp/ca-central-1_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:t3.xlarge,USD/h,0.1169,sp/ca-central-1_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:t3.2xlarge,USD/h,0.2689,sp/ca-central-1_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2339,sp/ca-central-1_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:c6i.large,USD/h,0.07056,sp/ca-central-1_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:c6i.large,USD/h,0.06174,sp/ca-central-1_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:c6i.xlarge,USD/h,0.14112,sp/ca-central-1_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:c6i.xlarge,USD/h,0.12348,sp/ca-central-1_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ca-central-1,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.28224,sp/ca-central-1_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ca-central-1,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.24696,sp/ca-central-1_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,ec2_od:m6i.large,USD/h,0.153,ec2_ondemand_sa-east-1.json,m6i large South America Sao Paulo Linux
+sa-east-1,ec2_od:m6i.xlarge,USD/h,0.306,ec2_ondemand_sa-east-1.json,m6i xlarge South America Sao Paulo Linux
+sa-east-1,ec2_od:m6i.2xlarge,USD/h,0.612,ec2_ondemand_sa-east-1.json,m6i 2xlarge South America Sao Paulo Linux
+sa-east-1,ec2_od:m6a.large,USD/h,0.1377,ec2_ondemand_sa-east-1.json,m6a large South America Sao Paulo Linux
+sa-east-1,ec2_od:m6a.xlarge,USD/h,0.2754,ec2_ondemand_sa-east-1.json,m6a xlarge South America Sao Paulo Linux
+sa-east-1,ec2_od:m6a.2xlarge,USD/h,0.5508,ec2_ondemand_sa-east-1.json,m6a 2xlarge South America Sao Paulo Linux
+sa-east-1,ec2_od:m6g.large,USD/h,0.1224,ec2_ondemand_sa-east-1.json,m6g large South America Sao Paulo Linux
+sa-east-1,ec2_od:m6g.xlarge,USD/h,0.2448,ec2_ondemand_sa-east-1.json,m6g xlarge South America Sao Paulo Linux
+sa-east-1,ec2_od:m6g.2xlarge,USD/h,0.4896,ec2_ondemand_sa-east-1.json,m6g 2xlarge South America Sao Paulo Linux
+sa-east-1,ec2_od:t3.large,USD/h,0.1344,ec2_ondemand_sa-east-1.json,t3 large South America Sao Paulo Linux
+sa-east-1,ec2_od:t3.xlarge,USD/h,0.2688,ec2_ondemand_sa-east-1.json,t3 xlarge South America Sao Paulo Linux
+sa-east-1,ec2_od:t3.2xlarge,USD/h,0.5376,ec2_ondemand_sa-east-1.json,t3 2xlarge South America Sao Paulo Linux
+sa-east-1,ec2_od:c6i.large,USD/h,0.131,ec2_ondemand_sa-east-1.json,c6i large South America Sao Paulo Linux
+sa-east-1,ec2_od:c6i.xlarge,USD/h,0.262,ec2_ondemand_sa-east-1.json,c6i xlarge South America Sao Paulo Linux
+sa-east-1,ec2_od:c6i.2xlarge,USD/h,0.524,ec2_ondemand_sa-east-1.json,c6i 2xlarge South America Sao Paulo Linux
+sa-east-1,sp_compute_1y_nu:m6i.large,USD/h,0.10395,sp/sa-east-1_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:m6i.large,USD/h,0.09482,sp/sa-east-1_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:m6i.xlarge,USD/h,0.2079,sp/sa-east-1_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:m6i.xlarge,USD/h,0.18963,sp/sa-east-1_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.4158,sp/sa-east-1_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.37926,sp/sa-east-1_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:m6a.large,USD/h,0.09356,sp/sa-east-1_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:m6a.large,USD/h,0.08533,sp/sa-east-1_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:m6a.xlarge,USD/h,0.18711,sp/sa-east-1_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:m6a.xlarge,USD/h,0.17067,sp/sa-east-1_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.37422,sp/sa-east-1_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.34133,sp/sa-east-1_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:m6g.large,USD/h,0.0827,sp/sa-east-1_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:m6g.large,USD/h,0.0771,sp/sa-east-1_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1654,sp/sa-east-1_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:m6g.xlarge,USD/h,0.1542,sp/sa-east-1_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.3307,sp/sa-east-1_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.3084,sp/sa-east-1_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:t3.large,USD/h,0.0888,sp/sa-east-1_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:t3.large,USD/h,0.0772,sp/sa-east-1_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:t3.xlarge,USD/h,0.1775,sp/sa-east-1_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:t3.xlarge,USD/h,0.1544,sp/sa-east-1_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:t3.2xlarge,USD/h,0.3551,sp/sa-east-1_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:t3.2xlarge,USD/h,0.3088,sp/sa-east-1_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:c6i.large,USD/h,0.09975,sp/sa-east-1_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:c6i.large,USD/h,0.08652,sp/sa-east-1_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:c6i.xlarge,USD/h,0.1995,sp/sa-east-1_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:c6i.xlarge,USD/h,0.17304,sp/sa-east-1_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+sa-east-1,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.399,sp/sa-east-1_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+sa-east-1,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.34608,sp/sa-east-1_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,ec2_od:m6i.large,USD/h,0.107,ec2_ondemand_eu-west-1.json,m6i large EU Ireland Linux
+eu-west-1,ec2_od:m6i.xlarge,USD/h,0.214,ec2_ondemand_eu-west-1.json,m6i xlarge EU Ireland Linux
+eu-west-1,ec2_od:m6i.2xlarge,USD/h,0.428,ec2_ondemand_eu-west-1.json,m6i 2xlarge EU Ireland Linux
+eu-west-1,ec2_od:m6a.large,USD/h,0.0963,ec2_ondemand_eu-west-1.json,m6a large EU Ireland Linux
+eu-west-1,ec2_od:m6a.xlarge,USD/h,0.1926,ec2_ondemand_eu-west-1.json,m6a xlarge EU Ireland Linux
+eu-west-1,ec2_od:m6a.2xlarge,USD/h,0.3852,ec2_ondemand_eu-west-1.json,m6a 2xlarge EU Ireland Linux
+eu-west-1,ec2_od:m6g.large,USD/h,0.086,ec2_ondemand_eu-west-1.json,m6g large EU Ireland Linux
+eu-west-1,ec2_od:m6g.xlarge,USD/h,0.172,ec2_ondemand_eu-west-1.json,m6g xlarge EU Ireland Linux
+eu-west-1,ec2_od:m6g.2xlarge,USD/h,0.344,ec2_ondemand_eu-west-1.json,m6g 2xlarge EU Ireland Linux
+eu-west-1,ec2_od:t3.large,USD/h,0.0912,ec2_ondemand_eu-west-1.json,t3 large EU Ireland Linux
+eu-west-1,ec2_od:t3.xlarge,USD/h,0.1824,ec2_ondemand_eu-west-1.json,t3 xlarge EU Ireland Linux
+eu-west-1,ec2_od:t3.2xlarge,USD/h,0.3648,ec2_ondemand_eu-west-1.json,t3 2xlarge EU Ireland Linux
+eu-west-1,ec2_od:c6i.large,USD/h,0.0912,ec2_ondemand_eu-west-1.json,c6i large EU Ireland Linux
+eu-west-1,ec2_od:c6i.xlarge,USD/h,0.1824,ec2_ondemand_eu-west-1.json,c6i xlarge EU Ireland Linux
+eu-west-1,ec2_od:c6i.2xlarge,USD/h,0.3648,ec2_ondemand_eu-west-1.json,c6i 2xlarge EU Ireland Linux
+eu-west-1,sp_compute_1y_nu:m6i.large,USD/h,0.08122,sp/eu-west-1_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:m6i.large,USD/h,0.07078,sp/eu-west-1_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:m6i.xlarge,USD/h,0.16244,sp/eu-west-1_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:m6i.xlarge,USD/h,0.14156,sp/eu-west-1_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.32488,sp/eu-west-1_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.28312,sp/eu-west-1_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:m6a.large,USD/h,0.0731,sp/eu-west-1_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:m6a.large,USD/h,0.0637,sp/eu-west-1_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:m6a.xlarge,USD/h,0.1462,sp/eu-west-1_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:m6a.xlarge,USD/h,0.1274,sp/eu-west-1_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.29239,sp/eu-west-1_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.25481,sp/eu-west-1_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:m6g.large,USD/h,0.065,sp/eu-west-1_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:m6g.large,USD/h,0.0535,sp/eu-west-1_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1299,sp/eu-west-1_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:m6g.xlarge,USD/h,0.1071,sp/eu-west-1_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.2599,sp/eu-west-1_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.2142,sp/eu-west-1_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:t3.large,USD/h,0.0747,sp/eu-west-1_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:t3.large,USD/h,0.0575,sp/eu-west-1_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:t3.xlarge,USD/h,0.1493,sp/eu-west-1_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:t3.xlarge,USD/h,0.1149,sp/eu-west-1_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:t3.2xlarge,USD/h,0.2986,sp/eu-west-1_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2298,sp/eu-west-1_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:c6i.large,USD/h,0.06969,sp/eu-west-1_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:c6i.large,USD/h,0.06038,sp/eu-west-1_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:c6i.xlarge,USD/h,0.13938,sp/eu-west-1_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:c6i.xlarge,USD/h,0.12075,sp/eu-west-1_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-1,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.27876,sp/eu-west-1_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-1,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.2415,sp/eu-west-1_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,ec2_od:m6i.large,USD/h,0.112,ec2_ondemand_eu-west-3.json,m6i large EU Paris Linux
+eu-west-3,ec2_od:m6i.xlarge,USD/h,0.224,ec2_ondemand_eu-west-3.json,m6i xlarge EU Paris Linux
+eu-west-3,ec2_od:m6i.2xlarge,USD/h,0.448,ec2_ondemand_eu-west-3.json,m6i 2xlarge EU Paris Linux
+eu-west-3,ec2_od:m6a.large,USD/h,0.1008,ec2_ondemand_eu-west-3.json,m6a large EU Paris Linux
+eu-west-3,ec2_od:m6a.xlarge,USD/h,0.2016,ec2_ondemand_eu-west-3.json,m6a xlarge EU Paris Linux
+eu-west-3,ec2_od:m6a.2xlarge,USD/h,0.4032,ec2_ondemand_eu-west-3.json,m6a 2xlarge EU Paris Linux
+eu-west-3,ec2_od:m6g.large,USD/h,0.09,ec2_ondemand_eu-west-3.json,m6g large EU Paris Linux
+eu-west-3,ec2_od:m6g.xlarge,USD/h,0.18,ec2_ondemand_eu-west-3.json,m6g xlarge EU Paris Linux
+eu-west-3,ec2_od:m6g.2xlarge,USD/h,0.36,ec2_ondemand_eu-west-3.json,m6g 2xlarge EU Paris Linux
+eu-west-3,ec2_od:t3.large,USD/h,0.0944,ec2_ondemand_eu-west-3.json,t3 large EU Paris Linux
+eu-west-3,ec2_od:t3.xlarge,USD/h,0.1888,ec2_ondemand_eu-west-3.json,t3 xlarge EU Paris Linux
+eu-west-3,ec2_od:t3.2xlarge,USD/h,0.3776,ec2_ondemand_eu-west-3.json,t3 2xlarge EU Paris Linux
+eu-west-3,ec2_od:c6i.large,USD/h,0.101,ec2_ondemand_eu-west-3.json,c6i large EU Paris Linux
+eu-west-3,ec2_od:c6i.xlarge,USD/h,0.202,ec2_ondemand_eu-west-3.json,c6i xlarge EU Paris Linux
+eu-west-3,ec2_od:c6i.2xlarge,USD/h,0.404,ec2_ondemand_eu-west-3.json,c6i 2xlarge EU Paris Linux
+eu-west-3,sp_compute_1y_nu:m6i.large,USD/h,0.08494,sp/eu-west-3_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:m6i.large,USD/h,0.07387,sp/eu-west-3_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:m6i.xlarge,USD/h,0.16988,sp/eu-west-3_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:m6i.xlarge,USD/h,0.14774,sp/eu-west-3_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.33976,sp/eu-west-3_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.29547,sp/eu-west-3_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:m6a.large,USD/h,0.07645,sp/eu-west-3_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:m6a.large,USD/h,0.06648,sp/eu-west-3_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:m6a.xlarge,USD/h,0.15289,sp/eu-west-3_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:m6a.xlarge,USD/h,0.13296,sp/eu-west-3_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.30579,sp/eu-west-3_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.26592,sp/eu-west-3_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:m6g.large,USD/h,0.0725,sp/eu-west-3_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:m6g.large,USD/h,0.0567,sp/eu-west-3_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1449,sp/eu-west-3_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:m6g.xlarge,USD/h,0.1134,sp/eu-west-3_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.2898,sp/eu-west-3_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.2268,sp/eu-west-3_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:t3.large,USD/h,0.0767,sp/eu-west-3_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:t3.large,USD/h,0.0595,sp/eu-west-3_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:t3.xlarge,USD/h,0.1534,sp/eu-west-3_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:t3.xlarge,USD/h,0.1189,sp/eu-west-3_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:t3.2xlarge,USD/h,0.3067,sp/eu-west-3_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2379,sp/eu-west-3_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:c6i.large,USD/h,0.07697,sp/eu-west-3_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:c6i.large,USD/h,0.06668,sp/eu-west-3_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:c6i.xlarge,USD/h,0.15393,sp/eu-west-3_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:c6i.xlarge,USD/h,0.13335,sp/eu-west-3_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-west-3,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.30786,sp/eu-west-3_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-west-3,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.2667,sp/eu-west-3_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,ec2_od:m6i.large,USD/h,0.115,ec2_ondemand_eu-central-1.json,m6i large EU Frankfurt Linux
+eu-central-1,ec2_od:m6i.xlarge,USD/h,0.23,ec2_ondemand_eu-central-1.json,m6i xlarge EU Frankfurt Linux
+eu-central-1,ec2_od:m6i.2xlarge,USD/h,0.46,ec2_ondemand_eu-central-1.json,m6i 2xlarge EU Frankfurt Linux
+eu-central-1,ec2_od:m6a.large,USD/h,0.1035,ec2_ondemand_eu-central-1.json,m6a large EU Frankfurt Linux
+eu-central-1,ec2_od:m6a.xlarge,USD/h,0.207,ec2_ondemand_eu-central-1.json,m6a xlarge EU Frankfurt Linux
+eu-central-1,ec2_od:m6a.2xlarge,USD/h,0.414,ec2_ondemand_eu-central-1.json,m6a 2xlarge EU Frankfurt Linux
+eu-central-1,ec2_od:m6g.large,USD/h,0.092,ec2_ondemand_eu-central-1.json,m6g large EU Frankfurt Linux
+eu-central-1,ec2_od:m6g.xlarge,USD/h,0.184,ec2_ondemand_eu-central-1.json,m6g xlarge EU Frankfurt Linux
+eu-central-1,ec2_od:m6g.2xlarge,USD/h,0.368,ec2_ondemand_eu-central-1.json,m6g 2xlarge EU Frankfurt Linux
+eu-central-1,ec2_od:t3.large,USD/h,0.096,ec2_ondemand_eu-central-1.json,t3 large EU Frankfurt Linux
+eu-central-1,ec2_od:t3.xlarge,USD/h,0.192,ec2_ondemand_eu-central-1.json,t3 xlarge EU Frankfurt Linux
+eu-central-1,ec2_od:t3.2xlarge,USD/h,0.384,ec2_ondemand_eu-central-1.json,t3 2xlarge EU Frankfurt Linux
+eu-central-1,ec2_od:c6i.large,USD/h,0.097,ec2_ondemand_eu-central-1.json,c6i large EU Frankfurt Linux
+eu-central-1,ec2_od:c6i.xlarge,USD/h,0.194,ec2_ondemand_eu-central-1.json,c6i xlarge EU Frankfurt Linux
+eu-central-1,ec2_od:c6i.2xlarge,USD/h,0.388,ec2_ondemand_eu-central-1.json,c6i 2xlarge EU Frankfurt Linux
+eu-central-1,sp_compute_1y_nu:m6i.large,USD/h,0.08769,sp/eu-central-1_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:m6i.large,USD/h,0.07607,sp/eu-central-1_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:m6i.xlarge,USD/h,0.17537,sp/eu-central-1_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:m6i.xlarge,USD/h,0.15215,sp/eu-central-1_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.35074,sp/eu-central-1_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.30429,sp/eu-central-1_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:m6a.large,USD/h,0.07892,sp/eu-central-1_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:m6a.large,USD/h,0.06847,sp/eu-central-1_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:m6a.xlarge,USD/h,0.15784,sp/eu-central-1_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:m6a.xlarge,USD/h,0.13693,sp/eu-central-1_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.31568,sp/eu-central-1_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.27386,sp/eu-central-1_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:m6g.large,USD/h,0.0701,sp/eu-central-1_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:m6g.large,USD/h,0.0577,sp/eu-central-1_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1403,sp/eu-central-1_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:m6g.xlarge,USD/h,0.1155,sp/eu-central-1_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.2806,sp/eu-central-1_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.231,sp/eu-central-1_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:t3.large,USD/h,0.0796,sp/eu-central-1_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:t3.large,USD/h,0.0605,sp/eu-central-1_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:t3.xlarge,USD/h,0.1592,sp/eu-central-1_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:t3.xlarge,USD/h,0.121,sp/eu-central-1_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:t3.2xlarge,USD/h,0.3185,sp/eu-central-1_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2419,sp/eu-central-1_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:c6i.large,USD/h,0.07382,sp/eu-central-1_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:c6i.large,USD/h,0.06395,sp/eu-central-1_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:c6i.xlarge,USD/h,0.14765,sp/eu-central-1_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:c6i.xlarge,USD/h,0.12789,sp/eu-central-1_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-central-1,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.2953,sp/eu-central-1_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-central-1,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.25578,sp/eu-central-1_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,ec2_od:m6i.large,USD/h,0.102,ec2_ondemand_eu-north-1.json,m6i large EU Stockholm Linux
+eu-north-1,ec2_od:m6i.xlarge,USD/h,0.204,ec2_ondemand_eu-north-1.json,m6i xlarge EU Stockholm Linux
+eu-north-1,ec2_od:m6i.2xlarge,USD/h,0.408,ec2_ondemand_eu-north-1.json,m6i 2xlarge EU Stockholm Linux
+eu-north-1,ec2_od:m6a.large,USD/h,,ec2_ondemand_eu-north-1.json,NOT OFFERED
+eu-north-1,ec2_od:m6a.xlarge,USD/h,,ec2_ondemand_eu-north-1.json,NOT OFFERED
+eu-north-1,ec2_od:m6a.2xlarge,USD/h,,ec2_ondemand_eu-north-1.json,NOT OFFERED
+eu-north-1,ec2_od:m6g.large,USD/h,0.082,ec2_ondemand_eu-north-1.json,m6g large EU Stockholm Linux
+eu-north-1,ec2_od:m6g.xlarge,USD/h,0.164,ec2_ondemand_eu-north-1.json,m6g xlarge EU Stockholm Linux
+eu-north-1,ec2_od:m6g.2xlarge,USD/h,0.328,ec2_ondemand_eu-north-1.json,m6g 2xlarge EU Stockholm Linux
+eu-north-1,ec2_od:t3.large,USD/h,0.0864,ec2_ondemand_eu-north-1.json,t3 large EU Stockholm Linux
+eu-north-1,ec2_od:t3.xlarge,USD/h,0.1728,ec2_ondemand_eu-north-1.json,t3 xlarge EU Stockholm Linux
+eu-north-1,ec2_od:t3.2xlarge,USD/h,0.3456,ec2_ondemand_eu-north-1.json,t3 2xlarge EU Stockholm Linux
+eu-north-1,ec2_od:c6i.large,USD/h,0.091,ec2_ondemand_eu-north-1.json,c6i large EU Stockholm Linux
+eu-north-1,ec2_od:c6i.xlarge,USD/h,0.182,ec2_ondemand_eu-north-1.json,c6i xlarge EU Stockholm Linux
+eu-north-1,ec2_od:c6i.2xlarge,USD/h,0.364,ec2_ondemand_eu-north-1.json,c6i 2xlarge EU Stockholm Linux
+eu-north-1,sp_compute_1y_nu:m6i.large,USD/h,0.07742,sp/eu-north-1_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:m6i.large,USD/h,0.06747,sp/eu-north-1_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:m6i.xlarge,USD/h,0.15484,sp/eu-north-1_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:m6i.xlarge,USD/h,0.13495,sp/eu-north-1_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.30968,sp/eu-north-1_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.26989,sp/eu-north-1_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:m6a.large,USD/h,,sp/eu-north-1_m6a.large.json,NOT AVAILABLE (HTTP 404)
+eu-north-1,sp_compute_1y_nu:m6a.xlarge,USD/h,,sp/eu-north-1_m6a.xlarge.json,NOT AVAILABLE (HTTP 404)
+eu-north-1,sp_compute_1y_nu:m6a.2xlarge,USD/h,,sp/eu-north-1_m6a.2xlarge.json,NOT AVAILABLE (HTTP 404)
+eu-north-1,sp_compute_1y_nu:m6g.large,USD/h,0.0662,sp/eu-north-1_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:m6g.large,USD/h,0.0515,sp/eu-north-1_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1323,sp/eu-north-1_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:m6g.xlarge,USD/h,0.1029,sp/eu-north-1_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.2646,sp/eu-north-1_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.2058,sp/eu-north-1_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:t3.large,USD/h,0.0707,sp/eu-north-1_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:t3.large,USD/h,0.0544,sp/eu-north-1_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:t3.xlarge,USD/h,0.1415,sp/eu-north-1_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:t3.xlarge,USD/h,0.1089,sp/eu-north-1_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:t3.2xlarge,USD/h,0.2829,sp/eu-north-1_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2177,sp/eu-north-1_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:c6i.large,USD/h,0.06632,sp/eu-north-1_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:c6i.large,USD/h,0.0602,sp/eu-north-1_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:c6i.xlarge,USD/h,0.13263,sp/eu-north-1_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:c6i.xlarge,USD/h,0.12039,sp/eu-north-1_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+eu-north-1,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.26526,sp/eu-north-1_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+eu-north-1,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.24079,sp/eu-north-1_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,ec2_od:m6i.large,USD/h,0.12,ec2_ondemand_ap-southeast-2.json,m6i large Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:m6i.xlarge,USD/h,0.24,ec2_ondemand_ap-southeast-2.json,m6i xlarge Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:m6i.2xlarge,USD/h,0.48,ec2_ondemand_ap-southeast-2.json,m6i 2xlarge Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:m6a.large,USD/h,0.108,ec2_ondemand_ap-southeast-2.json,m6a large Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:m6a.xlarge,USD/h,0.216,ec2_ondemand_ap-southeast-2.json,m6a xlarge Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:m6a.2xlarge,USD/h,0.432,ec2_ondemand_ap-southeast-2.json,m6a 2xlarge Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:m6g.large,USD/h,0.096,ec2_ondemand_ap-southeast-2.json,m6g large Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:m6g.xlarge,USD/h,0.192,ec2_ondemand_ap-southeast-2.json,m6g xlarge Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:m6g.2xlarge,USD/h,0.384,ec2_ondemand_ap-southeast-2.json,m6g 2xlarge Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:t3.large,USD/h,0.1056,ec2_ondemand_ap-southeast-2.json,t3 large Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:t3.xlarge,USD/h,0.2112,ec2_ondemand_ap-southeast-2.json,t3 xlarge Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:t3.2xlarge,USD/h,0.4224,ec2_ondemand_ap-southeast-2.json,t3 2xlarge Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:c6i.large,USD/h,0.111,ec2_ondemand_ap-southeast-2.json,c6i large Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:c6i.xlarge,USD/h,0.222,ec2_ondemand_ap-southeast-2.json,c6i xlarge Asia Pacific Sydney Linux
+ap-southeast-2,ec2_od:c6i.2xlarge,USD/h,0.444,ec2_ondemand_ap-southeast-2.json,c6i 2xlarge Asia Pacific Sydney Linux
+ap-southeast-2,sp_compute_1y_nu:m6i.large,USD/h,0.09121,sp/ap-southeast-2_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:m6i.large,USD/h,0.07938,sp/ap-southeast-2_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:m6i.xlarge,USD/h,0.18243,sp/ap-southeast-2_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:m6i.xlarge,USD/h,0.15876,sp/ap-southeast-2_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.36486,sp/ap-southeast-2_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.31752,sp/ap-southeast-2_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:m6a.large,USD/h,0.08209,sp/ap-southeast-2_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:m6a.large,USD/h,0.07144,sp/ap-southeast-2_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:m6a.xlarge,USD/h,0.16419,sp/ap-southeast-2_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:m6a.xlarge,USD/h,0.14288,sp/ap-southeast-2_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.32837,sp/ap-southeast-2_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.28577,sp/ap-southeast-2_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:m6g.large,USD/h,0.0769,sp/ap-southeast-2_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:m6g.large,USD/h,0.0605,sp/ap-southeast-2_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1538,sp/ap-southeast-2_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:m6g.xlarge,USD/h,0.121,sp/ap-southeast-2_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.3076,sp/ap-southeast-2_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.2419,sp/ap-southeast-2_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:t3.large,USD/h,0.0825,sp/ap-southeast-2_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:t3.large,USD/h,0.0665,sp/ap-southeast-2_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:t3.xlarge,USD/h,0.165,sp/ap-southeast-2_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:t3.xlarge,USD/h,0.1331,sp/ap-southeast-2_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:t3.2xlarge,USD/h,0.33,sp/ap-southeast-2_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2661,sp/ap-southeast-2_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:c6i.large,USD/h,0.08137,sp/ap-southeast-2_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:c6i.large,USD/h,0.07329,sp/ap-southeast-2_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:c6i.xlarge,USD/h,0.16275,sp/ap-southeast-2_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:c6i.xlarge,USD/h,0.14658,sp/ap-southeast-2_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.3255,sp/ap-southeast-2_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-2,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.29316,sp/ap-southeast-2_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,ec2_od:m6i.large,USD/h,0.12,ec2_ondemand_ap-southeast-1.json,m6i large Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:m6i.xlarge,USD/h,0.24,ec2_ondemand_ap-southeast-1.json,m6i xlarge Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:m6i.2xlarge,USD/h,0.48,ec2_ondemand_ap-southeast-1.json,m6i 2xlarge Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:m6a.large,USD/h,0.108,ec2_ondemand_ap-southeast-1.json,m6a large Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:m6a.xlarge,USD/h,0.216,ec2_ondemand_ap-southeast-1.json,m6a xlarge Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:m6a.2xlarge,USD/h,0.432,ec2_ondemand_ap-southeast-1.json,m6a 2xlarge Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:m6g.large,USD/h,0.096,ec2_ondemand_ap-southeast-1.json,m6g large Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:m6g.xlarge,USD/h,0.192,ec2_ondemand_ap-southeast-1.json,m6g xlarge Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:m6g.2xlarge,USD/h,0.384,ec2_ondemand_ap-southeast-1.json,m6g 2xlarge Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:t3.large,USD/h,0.1056,ec2_ondemand_ap-southeast-1.json,t3 large Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:t3.xlarge,USD/h,0.2112,ec2_ondemand_ap-southeast-1.json,t3 xlarge Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:t3.2xlarge,USD/h,0.4224,ec2_ondemand_ap-southeast-1.json,t3 2xlarge Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:c6i.large,USD/h,0.098,ec2_ondemand_ap-southeast-1.json,c6i large Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:c6i.xlarge,USD/h,0.196,ec2_ondemand_ap-southeast-1.json,c6i xlarge Asia Pacific Singapore Linux
+ap-southeast-1,ec2_od:c6i.2xlarge,USD/h,0.392,ec2_ondemand_ap-southeast-1.json,c6i 2xlarge Asia Pacific Singapore Linux
+ap-southeast-1,sp_compute_1y_nu:m6i.large,USD/h,0.08936,sp/ap-southeast-1_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:m6i.large,USD/h,0.07938,sp/ap-southeast-1_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:m6i.xlarge,USD/h,0.17871,sp/ap-southeast-1_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:m6i.xlarge,USD/h,0.15876,sp/ap-southeast-1_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.35742,sp/ap-southeast-1_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.31752,sp/ap-southeast-1_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:m6a.large,USD/h,0.08042,sp/ap-southeast-1_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:m6a.large,USD/h,0.07144,sp/ap-southeast-1_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:m6a.xlarge,USD/h,0.16084,sp/ap-southeast-1_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:m6a.xlarge,USD/h,0.14288,sp/ap-southeast-1_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.32168,sp/ap-southeast-1_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.28577,sp/ap-southeast-1_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:m6g.large,USD/h,0.0719,sp/ap-southeast-1_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:m6g.large,USD/h,0.0605,sp/ap-southeast-1_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1438,sp/ap-southeast-1_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:m6g.xlarge,USD/h,0.121,sp/ap-southeast-1_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.2876,sp/ap-southeast-1_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.2419,sp/ap-southeast-1_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:t3.large,USD/h,0.0764,sp/ap-southeast-1_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:t3.large,USD/h,0.0664,sp/ap-southeast-1_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:t3.xlarge,USD/h,0.1527,sp/ap-southeast-1_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:t3.xlarge,USD/h,0.1328,sp/ap-southeast-1_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:t3.2xlarge,USD/h,0.3055,sp/ap-southeast-1_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2656,sp/ap-southeast-1_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:c6i.large,USD/h,0.07438,sp/ap-southeast-1_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:c6i.large,USD/h,0.06505,sp/ap-southeast-1_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:c6i.xlarge,USD/h,0.14877,sp/ap-southeast-1_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:c6i.xlarge,USD/h,0.13009,sp/ap-southeast-1_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.29753,sp/ap-southeast-1_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-southeast-1,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.26019,sp/ap-southeast-1_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,ec2_od:m6i.large,USD/h,0.124,ec2_ondemand_ap-northeast-1.json,m6i large Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:m6i.xlarge,USD/h,0.248,ec2_ondemand_ap-northeast-1.json,m6i xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:m6i.2xlarge,USD/h,0.496,ec2_ondemand_ap-northeast-1.json,m6i 2xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:m6a.large,USD/h,0.1116,ec2_ondemand_ap-northeast-1.json,m6a large Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:m6a.xlarge,USD/h,0.2232,ec2_ondemand_ap-northeast-1.json,m6a xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:m6a.2xlarge,USD/h,0.4464,ec2_ondemand_ap-northeast-1.json,m6a 2xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:m6g.large,USD/h,0.099,ec2_ondemand_ap-northeast-1.json,m6g large Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:m6g.xlarge,USD/h,0.198,ec2_ondemand_ap-northeast-1.json,m6g xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:m6g.2xlarge,USD/h,0.396,ec2_ondemand_ap-northeast-1.json,m6g 2xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:t3.large,USD/h,0.1088,ec2_ondemand_ap-northeast-1.json,t3 large Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:t3.xlarge,USD/h,0.2176,ec2_ondemand_ap-northeast-1.json,t3 xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:t3.2xlarge,USD/h,0.4352,ec2_ondemand_ap-northeast-1.json,t3 2xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:c6i.large,USD/h,0.107,ec2_ondemand_ap-northeast-1.json,c6i large Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:c6i.xlarge,USD/h,0.214,ec2_ondemand_ap-northeast-1.json,c6i xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,ec2_od:c6i.2xlarge,USD/h,0.428,ec2_ondemand_ap-northeast-1.json,c6i 2xlarge Asia Pacific Tokyo Linux
+ap-northeast-1,sp_compute_1y_nu:m6i.large,USD/h,0.09392,sp/ap-northeast-1_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:m6i.large,USD/h,0.08216,sp/ap-northeast-1_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:m6i.xlarge,USD/h,0.18785,sp/ap-northeast-1_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:m6i.xlarge,USD/h,0.16432,sp/ap-northeast-1_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.37569,sp/ap-northeast-1_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.32865,sp/ap-northeast-1_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:m6a.large,USD/h,0.08453,sp/ap-northeast-1_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:m6a.large,USD/h,0.07395,sp/ap-northeast-1_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:m6a.xlarge,USD/h,0.16906,sp/ap-northeast-1_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:m6a.xlarge,USD/h,0.14789,sp/ap-northeast-1_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.33812,sp/ap-northeast-1_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.29578,sp/ap-northeast-1_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:m6g.large,USD/h,0.0751,sp/ap-northeast-1_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:m6g.large,USD/h,0.063,sp/ap-northeast-1_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:m6g.xlarge,USD/h,0.1503,sp/ap-northeast-1_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:m6g.xlarge,USD/h,0.126,sp/ap-northeast-1_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.3006,sp/ap-northeast-1_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.252,sp/ap-northeast-1_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:t3.large,USD/h,0.0855,sp/ap-northeast-1_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:t3.large,USD/h,0.0685,sp/ap-northeast-1_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:t3.xlarge,USD/h,0.171,sp/ap-northeast-1_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:t3.xlarge,USD/h,0.1371,sp/ap-northeast-1_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:t3.2xlarge,USD/h,0.3419,sp/ap-northeast-1_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2742,sp/ap-northeast-1_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:c6i.large,USD/h,0.08123,sp/ap-northeast-1_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:c6i.large,USD/h,0.07056,sp/ap-northeast-1_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:c6i.xlarge,USD/h,0.16246,sp/ap-northeast-1_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:c6i.xlarge,USD/h,0.14112,sp/ap-northeast-1_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.32492,sp/ap-northeast-1_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-northeast-1,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.28224,sp/ap-northeast-1_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,ec2_od:m6i.large,USD/h,0.101,ec2_ondemand_ap-south-1.json,m6i large Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:m6i.xlarge,USD/h,0.202,ec2_ondemand_ap-south-1.json,m6i xlarge Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:m6i.2xlarge,USD/h,0.404,ec2_ondemand_ap-south-1.json,m6i 2xlarge Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:m6a.large,USD/h,0.05555,ec2_ondemand_ap-south-1.json,m6a large Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:m6a.xlarge,USD/h,0.1111,ec2_ondemand_ap-south-1.json,m6a xlarge Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:m6a.2xlarge,USD/h,0.2222,ec2_ondemand_ap-south-1.json,m6a 2xlarge Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:m6g.large,USD/h,0.0506,ec2_ondemand_ap-south-1.json,m6g large Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:m6g.xlarge,USD/h,0.1012,ec2_ondemand_ap-south-1.json,m6g xlarge Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:m6g.2xlarge,USD/h,0.2024,ec2_ondemand_ap-south-1.json,m6g 2xlarge Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:t3.large,USD/h,0.0896,ec2_ondemand_ap-south-1.json,t3 large Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:t3.xlarge,USD/h,0.1792,ec2_ondemand_ap-south-1.json,t3 xlarge Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:t3.2xlarge,USD/h,0.3584,ec2_ondemand_ap-south-1.json,t3 2xlarge Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:c6i.large,USD/h,0.085,ec2_ondemand_ap-south-1.json,c6i large Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:c6i.xlarge,USD/h,0.17,ec2_ondemand_ap-south-1.json,c6i xlarge Asia Pacific Mumbai Linux
+ap-south-1,ec2_od:c6i.2xlarge,USD/h,0.34,ec2_ondemand_ap-south-1.json,c6i 2xlarge Asia Pacific Mumbai Linux
+ap-south-1,sp_compute_1y_nu:m6i.large,USD/h,0.07455,sp/ap-south-1_m6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:m6i.large,USD/h,0.0667,sp/ap-south-1_m6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:m6i.xlarge,USD/h,0.1491,sp/ap-south-1_m6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:m6i.xlarge,USD/h,0.1334,sp/ap-south-1_m6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:m6i.2xlarge,USD/h,0.2982,sp/ap-south-1_m6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:m6i.2xlarge,USD/h,0.26681,sp/ap-south-1_m6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:m6a.large,USD/h,0.041,sp/ap-south-1_m6a.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:m6a.large,USD/h,0.03669,sp/ap-south-1_m6a.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:m6a.xlarge,USD/h,0.082,sp/ap-south-1_m6a.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:m6a.xlarge,USD/h,0.07337,sp/ap-south-1_m6a.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:m6a.2xlarge,USD/h,0.16401,sp/ap-south-1_m6a.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:m6a.2xlarge,USD/h,0.14674,sp/ap-south-1_m6a.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:m6g.large,USD/h,0.0376,sp/ap-south-1_m6g.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:m6g.large,USD/h,0.0319,sp/ap-south-1_m6g.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:m6g.xlarge,USD/h,0.0752,sp/ap-south-1_m6g.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:m6g.xlarge,USD/h,0.0638,sp/ap-south-1_m6g.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:m6g.2xlarge,USD/h,0.1504,sp/ap-south-1_m6g.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:m6g.2xlarge,USD/h,0.1275,sp/ap-south-1_m6g.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:t3.large,USD/h,0.0649,sp/ap-south-1_t3.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:t3.large,USD/h,0.0564,sp/ap-south-1_t3.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:t3.xlarge,USD/h,0.1298,sp/ap-south-1_t3.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:t3.xlarge,USD/h,0.1129,sp/ap-south-1_t3.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:t3.2xlarge,USD/h,0.2596,sp/ap-south-1_t3.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:t3.2xlarge,USD/h,0.2257,sp/ap-south-1_t3.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:c6i.large,USD/h,0.06478,sp/ap-south-1_c6i.large.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:c6i.large,USD/h,0.05628,sp/ap-south-1_c6i.large.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:c6i.xlarge,USD/h,0.12957,sp/ap-south-1_c6i.xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:c6i.xlarge,USD/h,0.11256,sp/ap-south-1_c6i.xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+ap-south-1,sp_compute_1y_nu:c6i.2xlarge,USD/h,0.25914,sp/ap-south-1_c6i.2xlarge.json,ComputeSavingsPlans 1 year No Upfront
+ap-south-1,sp_instance_1y_nu:c6i.2xlarge,USD/h,0.22512,sp/ap-south-1_c6i.2xlarge.json,EC2InstanceSavingsPlans 1 year No Upfront
+us-east-1,rds_od:db.m6i.large:Single-AZ,USD/h,0.178,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+us-east-1,rds_od:db.m6i.large:Multi-AZ,USD/h,0.356,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+us-east-1,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.356,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+us-east-1,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.712,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+us-east-1,rds_od:db.m6g.large:Single-AZ,USD/h,0.159,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+us-east-1,rds_od:db.m6g.large:Multi-AZ,USD/h,0.318,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+us-east-1,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.318,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+us-east-1,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.636,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+us-east-1,rds_storage_gp3:Single-AZ,USD/GB-month,0.115,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+us-east-1,rds_storage_gp3:Multi-AZ,USD/GB-month,0.23,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+us-west-2,rds_od:db.m6i.large:Single-AZ,USD/h,0.178,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+us-west-2,rds_od:db.m6i.large:Multi-AZ,USD/h,0.356,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+us-west-2,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.356,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+us-west-2,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.712,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+us-west-2,rds_od:db.m6g.large:Single-AZ,USD/h,0.159,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+us-west-2,rds_od:db.m6g.large:Multi-AZ,USD/h,0.318,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+us-west-2,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.318,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+us-west-2,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.636,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+us-west-2,rds_storage_gp3:Single-AZ,USD/GB-month,0.115,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+us-west-2,rds_storage_gp3:Multi-AZ,USD/GB-month,0.23,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+ca-central-1,rds_od:db.m6i.large:Single-AZ,USD/h,0.196,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+ca-central-1,rds_od:db.m6i.large:Multi-AZ,USD/h,0.392,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+ca-central-1,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.392,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+ca-central-1,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.784,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+ca-central-1,rds_od:db.m6g.large:Single-AZ,USD/h,0.175,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+ca-central-1,rds_od:db.m6g.large:Multi-AZ,USD/h,0.35,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+ca-central-1,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.35,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+ca-central-1,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.7,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+ca-central-1,rds_storage_gp3:Single-AZ,USD/GB-month,0.127,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+ca-central-1,rds_storage_gp3:Multi-AZ,USD/GB-month,0.254,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+sa-east-1,rds_od:db.m6i.large:Single-AZ,USD/h,0.233,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+sa-east-1,rds_od:db.m6i.large:Multi-AZ,USD/h,0.466,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+sa-east-1,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.466,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+sa-east-1,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.932,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+sa-east-1,rds_od:db.m6g.large:Single-AZ,USD/h,0.208,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+sa-east-1,rds_od:db.m6g.large:Multi-AZ,USD/h,0.416,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+sa-east-1,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.416,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+sa-east-1,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.833,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+sa-east-1,rds_storage_gp3:Single-AZ,USD/GB-month,0.219,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+sa-east-1,rds_storage_gp3:Multi-AZ,USD/GB-month,0.438,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+eu-west-1,rds_od:db.m6i.large:Single-AZ,USD/h,0.197,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+eu-west-1,rds_od:db.m6i.large:Multi-AZ,USD/h,0.394,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+eu-west-1,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.394,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+eu-west-1,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.788,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+eu-west-1,rds_od:db.m6g.large:Single-AZ,USD/h,0.176,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+eu-west-1,rds_od:db.m6g.large:Multi-AZ,USD/h,0.352,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+eu-west-1,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.352,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+eu-west-1,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.704,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+eu-west-1,rds_storage_gp3:Single-AZ,USD/GB-month,0.127,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+eu-west-1,rds_storage_gp3:Multi-AZ,USD/GB-month,0.254,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+eu-west-3,rds_od:db.m6i.large:Single-AZ,USD/h,0.206,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+eu-west-3,rds_od:db.m6i.large:Multi-AZ,USD/h,0.412,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+eu-west-3,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.412,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+eu-west-3,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.824,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+eu-west-3,rds_od:db.m6g.large:Single-AZ,USD/h,0.184,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+eu-west-3,rds_od:db.m6g.large:Multi-AZ,USD/h,0.368,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+eu-west-3,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.368,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+eu-west-3,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.736,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+eu-west-3,rds_storage_gp3:Single-AZ,USD/GB-month,0.133,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+eu-west-3,rds_storage_gp3:Multi-AZ,USD/GB-month,0.266,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+eu-central-1,rds_od:db.m6i.large:Single-AZ,USD/h,0.212,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+eu-central-1,rds_od:db.m6i.large:Multi-AZ,USD/h,0.424,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+eu-central-1,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.424,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+eu-central-1,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.848,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+eu-central-1,rds_od:db.m6g.large:Single-AZ,USD/h,0.189,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+eu-central-1,rds_od:db.m6g.large:Multi-AZ,USD/h,0.379,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+eu-central-1,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.379,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+eu-central-1,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.757,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+eu-central-1,rds_storage_gp3:Single-AZ,USD/GB-month,0.137,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+eu-central-1,rds_storage_gp3:Multi-AZ,USD/GB-month,0.274,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+eu-north-1,rds_od:db.m6i.large:Single-AZ,USD/h,0.187,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+eu-north-1,rds_od:db.m6i.large:Multi-AZ,USD/h,0.374,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+eu-north-1,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.374,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+eu-north-1,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.748,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+eu-north-1,rds_od:db.m6g.large:Single-AZ,USD/h,0.167,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+eu-north-1,rds_od:db.m6g.large:Multi-AZ,USD/h,0.334,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+eu-north-1,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.334,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+eu-north-1,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.668,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+eu-north-1,rds_storage_gp3:Single-AZ,USD/GB-month,0.12,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+eu-north-1,rds_storage_gp3:Multi-AZ,USD/GB-month,0.24,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+ap-southeast-2,rds_od:db.m6i.large:Single-AZ,USD/h,0.247,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+ap-southeast-2,rds_od:db.m6i.large:Multi-AZ,USD/h,0.494,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+ap-southeast-2,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.494,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+ap-southeast-2,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.988,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+ap-southeast-2,rds_od:db.m6g.large:Single-AZ,USD/h,0.221,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+ap-southeast-2,rds_od:db.m6g.large:Multi-AZ,USD/h,0.441,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+ap-southeast-2,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.441,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+ap-southeast-2,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.883,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+ap-southeast-2,rds_storage_gp3:Single-AZ,USD/GB-month,0.138,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+ap-southeast-2,rds_storage_gp3:Multi-AZ,USD/GB-month,0.276,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+ap-southeast-1,rds_od:db.m6i.large:Single-AZ,USD/h,0.247,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+ap-southeast-1,rds_od:db.m6i.large:Multi-AZ,USD/h,0.494,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+ap-southeast-1,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.494,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+ap-southeast-1,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.988,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+ap-southeast-1,rds_od:db.m6g.large:Single-AZ,USD/h,0.221,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+ap-southeast-1,rds_od:db.m6g.large:Multi-AZ,USD/h,0.441,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+ap-southeast-1,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.441,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+ap-southeast-1,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.883,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+ap-southeast-1,rds_storage_gp3:Single-AZ,USD/GB-month,0.138,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+ap-southeast-1,rds_storage_gp3:Multi-AZ,USD/GB-month,0.276,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+ap-northeast-1,rds_od:db.m6i.large:Single-AZ,USD/h,0.247,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+ap-northeast-1,rds_od:db.m6i.large:Multi-AZ,USD/h,0.494,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+ap-northeast-1,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.494,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+ap-northeast-1,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,0.988,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+ap-northeast-1,rds_od:db.m6g.large:Single-AZ,USD/h,0.221,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+ap-northeast-1,rds_od:db.m6g.large:Multi-AZ,USD/h,0.441,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+ap-northeast-1,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.441,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+ap-northeast-1,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.883,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+ap-northeast-1,rds_storage_gp3:Single-AZ,USD/GB-month,0.138,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+ap-northeast-1,rds_storage_gp3:Multi-AZ,USD/GB-month,0.276,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+ap-south-1,rds_od:db.m6i.large:Single-AZ,USD/h,0.253,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Single-AZ Current Generation
+ap-south-1,rds_od:db.m6i.large:Multi-AZ,USD/h,0.506,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.large General purpose Multi-AZ Current Generation
+ap-south-1,rds_od:db.m6i.xlarge:Single-AZ,USD/h,0.506,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Single-AZ Current Generation
+ap-south-1,rds_od:db.m6i.xlarge:Multi-AZ,USD/h,1.012,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6i.xlarge General purpose Multi-AZ Current Generation
+ap-south-1,rds_od:db.m6g.large:Single-AZ,USD/h,0.226,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Single-AZ Current Generation
+ap-south-1,rds_od:db.m6g.large:Multi-AZ,USD/h,0.452,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.large General purpose Multi-AZ Current Generation
+ap-south-1,rds_od:db.m6g.xlarge:Single-AZ,USD/h,0.452,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Single-AZ Current Generation
+ap-south-1,rds_od:db.m6g.xlarge:Multi-AZ,USD/h,0.904,rds_postgresql_ondemand.json,Database Instance PostgreSQL No license required db m6g.xlarge General purpose Multi-AZ Current Generation
+ap-south-1,rds_storage_gp3:Single-AZ,USD/GB-month,0.131,rds_storage.json,Database Storage Single AZ General Purpose-GP3
+ap-south-1,rds_storage_gp3:Multi-AZ,USD/GB-month,0.262,rds_storage.json,Database Storage Multi AZ General Purpose-GP3
+us-east-1,s3_std_storage,USD/GB-month,0.023,s3.json,Standard Storage First 50 TB per GB Mo
+us-east-1,s3_ia_storage,USD/GB-month,0.0125,s3.json,Standard Infrequent Access Storage per GB-Mo
+us-east-1,s3_it_frequent,USD/GB-month,0.023,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+us-east-1,s3_it_infrequent,USD/GB-month,0.0125,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+us-east-1,s3_it_archive_instant,USD/GB-month,0.004,s3.json,Intelligent Tiering Archive Instant Access
+us-east-1,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+us-east-1,s3_get_std,USD/request,4e-07,s3.json,GET and all other requests per Requests
+us-east-1,s3_put_std,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+us-east-1,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+us-east-1,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+us-east-1,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+us-east-1,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+us-east-1,s3_get_it,USD/request,4e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+us-east-1,s3_put_it,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+us-west-2,s3_std_storage,USD/GB-month,0.023,s3.json,Standard Storage First 50 TB per GB Mo
+us-west-2,s3_ia_storage,USD/GB-month,0.0125,s3.json,Standard Infrequent Access Storage per GB-Mo
+us-west-2,s3_it_frequent,USD/GB-month,0.023,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+us-west-2,s3_it_infrequent,USD/GB-month,0.0125,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+us-west-2,s3_it_archive_instant,USD/GB-month,0.004,s3.json,Intelligent Tiering Archive Instant Access
+us-west-2,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+us-west-2,s3_get_std,USD/request,4e-07,s3.json,GET and all other requests per Requests
+us-west-2,s3_put_std,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+us-west-2,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+us-west-2,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+us-west-2,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+us-west-2,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+us-west-2,s3_get_it,USD/request,4e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+us-west-2,s3_put_it,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+ca-central-1,s3_std_storage,USD/GB-month,0.025,s3.json,Standard Storage First 50 TB per GB Mo
+ca-central-1,s3_ia_storage,USD/GB-month,0.0138,s3.json,Standard Infrequent Access Storage per GB-Mo
+ca-central-1,s3_it_frequent,USD/GB-month,0.025,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+ca-central-1,s3_it_infrequent,USD/GB-month,0.0138,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+ca-central-1,s3_it_archive_instant,USD/GB-month,0.005,s3.json,Intelligent Tiering Archive Instant Access
+ca-central-1,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+ca-central-1,s3_get_std,USD/request,4.4e-07,s3.json,GET and all other requests per Requests
+ca-central-1,s3_put_std,USD/request,5.5e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+ca-central-1,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+ca-central-1,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+ca-central-1,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+ca-central-1,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+ca-central-1,s3_get_it,USD/request,4.4e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+ca-central-1,s3_put_it,USD/request,5.5e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+sa-east-1,s3_std_storage,USD/GB-month,0.0405,s3.json,Standard Storage First 50 TB per GB Mo
+sa-east-1,s3_ia_storage,USD/GB-month,0.0221,s3.json,Standard Infrequent Access Storage per GB-Mo
+sa-east-1,s3_it_frequent,USD/GB-month,0.0405,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+sa-east-1,s3_it_infrequent,USD/GB-month,0.0221,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+sa-east-1,s3_it_archive_instant,USD/GB-month,0.0083,s3.json,Intelligent Tiering Archive Instant Access
+sa-east-1,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+sa-east-1,s3_get_std,USD/request,5.6e-07,s3.json,GET and all other requests per Requests
+sa-east-1,s3_put_std,USD/request,7e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+sa-east-1,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+sa-east-1,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+sa-east-1,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+sa-east-1,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+sa-east-1,s3_get_it,USD/request,5.6e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+sa-east-1,s3_put_it,USD/request,7e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+eu-west-1,s3_std_storage,USD/GB-month,0.023,s3.json,Standard Storage First 50 TB per GB Mo
+eu-west-1,s3_ia_storage,USD/GB-month,0.0125,s3.json,Standard Infrequent Access Storage per GB-Mo
+eu-west-1,s3_it_frequent,USD/GB-month,0.023,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+eu-west-1,s3_it_infrequent,USD/GB-month,0.0125,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+eu-west-1,s3_it_archive_instant,USD/GB-month,0.004,s3.json,Intelligent Tiering Archive Instant Access
+eu-west-1,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+eu-west-1,s3_get_std,USD/request,4e-07,s3.json,GET and all other requests per Requests
+eu-west-1,s3_put_std,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+eu-west-1,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+eu-west-1,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+eu-west-1,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+eu-west-1,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+eu-west-1,s3_get_it,USD/request,4e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+eu-west-1,s3_put_it,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+eu-west-3,s3_std_storage,USD/GB-month,0.024,s3.json,Standard Storage First 50 TB per GB Mo
+eu-west-3,s3_ia_storage,USD/GB-month,0.0131,s3.json,Standard Infrequent Access Storage per GB-Mo
+eu-west-3,s3_it_frequent,USD/GB-month,0.024,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+eu-west-3,s3_it_infrequent,USD/GB-month,0.0131,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+eu-west-3,s3_it_archive_instant,USD/GB-month,0.005,s3.json,Intelligent Tiering Archive Instant Access
+eu-west-3,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+eu-west-3,s3_get_std,USD/request,4.2e-07,s3.json,GET and all other requests per Requests
+eu-west-3,s3_put_std,USD/request,5.3e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+eu-west-3,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+eu-west-3,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+eu-west-3,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+eu-west-3,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+eu-west-3,s3_get_it,USD/request,4.2e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+eu-west-3,s3_put_it,USD/request,5.3e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+eu-central-1,s3_std_storage,USD/GB-month,0.0245,s3.json,Standard Storage First 50 TB per GB Mo
+eu-central-1,s3_ia_storage,USD/GB-month,0.0135,s3.json,Standard Infrequent Access Storage per GB-Mo
+eu-central-1,s3_it_frequent,USD/GB-month,0.0245,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+eu-central-1,s3_it_infrequent,USD/GB-month,0.0135,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+eu-central-1,s3_it_archive_instant,USD/GB-month,0.005,s3.json,Intelligent Tiering Archive Instant Access
+eu-central-1,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+eu-central-1,s3_get_std,USD/request,4.3e-07,s3.json,GET and all other requests per Requests
+eu-central-1,s3_put_std,USD/request,5.4e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+eu-central-1,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+eu-central-1,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+eu-central-1,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+eu-central-1,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+eu-central-1,s3_get_it,USD/request,4.3e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+eu-central-1,s3_put_it,USD/request,5.4e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+eu-north-1,s3_std_storage,USD/GB-month,0.023,s3.json,Standard Storage First 50 TB per GB Mo
+eu-north-1,s3_ia_storage,USD/GB-month,0.0125,s3.json,Standard Infrequent Access Storage per GB-Mo
+eu-north-1,s3_it_frequent,USD/GB-month,0.023,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+eu-north-1,s3_it_infrequent,USD/GB-month,0.0125,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+eu-north-1,s3_it_archive_instant,USD/GB-month,0.004,s3.json,Intelligent Tiering Archive Instant Access
+eu-north-1,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+eu-north-1,s3_get_std,USD/request,4e-07,s3.json,GET and all other requests per Requests
+eu-north-1,s3_put_std,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+eu-north-1,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+eu-north-1,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+eu-north-1,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+eu-north-1,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+eu-north-1,s3_get_it,USD/request,4e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+eu-north-1,s3_put_it,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+ap-southeast-2,s3_std_storage,USD/GB-month,0.025,s3.json,Standard Storage First 50 TB per GB Mo
+ap-southeast-2,s3_ia_storage,USD/GB-month,0.0138,s3.json,Standard Infrequent Access Storage per GB-Mo
+ap-southeast-2,s3_it_frequent,USD/GB-month,0.025,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+ap-southeast-2,s3_it_infrequent,USD/GB-month,0.0138,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+ap-southeast-2,s3_it_archive_instant,USD/GB-month,0.005,s3.json,Intelligent Tiering Archive Instant Access
+ap-southeast-2,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+ap-southeast-2,s3_get_std,USD/request,4.4e-07,s3.json,GET and all other requests per Requests
+ap-southeast-2,s3_put_std,USD/request,5.5e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+ap-southeast-2,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+ap-southeast-2,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+ap-southeast-2,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+ap-southeast-2,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+ap-southeast-2,s3_get_it,USD/request,4.4e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+ap-southeast-2,s3_put_it,USD/request,5.5e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+ap-southeast-1,s3_std_storage,USD/GB-month,0.025,s3.json,Standard Storage First 50 TB per GB Mo
+ap-southeast-1,s3_ia_storage,USD/GB-month,0.0138,s3.json,Standard Infrequent Access Storage per GB-Mo
+ap-southeast-1,s3_it_frequent,USD/GB-month,0.025,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+ap-southeast-1,s3_it_infrequent,USD/GB-month,0.0138,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+ap-southeast-1,s3_it_archive_instant,USD/GB-month,0.005,s3.json,Intelligent Tiering Archive Instant Access
+ap-southeast-1,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+ap-southeast-1,s3_get_std,USD/request,4e-07,s3.json,GET and all other requests per Requests
+ap-southeast-1,s3_put_std,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+ap-southeast-1,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+ap-southeast-1,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+ap-southeast-1,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+ap-southeast-1,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+ap-southeast-1,s3_get_it,USD/request,4e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+ap-southeast-1,s3_put_it,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+ap-northeast-1,s3_std_storage,USD/GB-month,0.025,s3.json,Standard Storage First 50 TB per GB Mo
+ap-northeast-1,s3_ia_storage,USD/GB-month,0.0138,s3.json,Standard Infrequent Access Storage per GB-Mo
+ap-northeast-1,s3_it_frequent,USD/GB-month,0.025,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+ap-northeast-1,s3_it_infrequent,USD/GB-month,0.0138,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+ap-northeast-1,s3_it_archive_instant,USD/GB-month,0.005,s3.json,Intelligent Tiering Archive Instant Access
+ap-northeast-1,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+ap-northeast-1,s3_get_std,USD/request,3.7e-07,s3.json,GET and all other requests per Requests
+ap-northeast-1,s3_put_std,USD/request,4.7e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+ap-northeast-1,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+ap-northeast-1,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+ap-northeast-1,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+ap-northeast-1,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+ap-northeast-1,s3_get_it,USD/request,3.7e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+ap-northeast-1,s3_put_it,USD/request,4.7e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+ap-south-1,s3_std_storage,USD/GB-month,0.025,s3.json,Standard Storage First 50 TB per GB Mo
+ap-south-1,s3_ia_storage,USD/GB-month,0.0138,s3.json,Standard Infrequent Access Storage per GB-Mo
+ap-south-1,s3_it_frequent,USD/GB-month,0.025,s3.json,Intelligent Tiering Frequent Access First 50 TB per GB Mo
+ap-south-1,s3_it_infrequent,USD/GB-month,0.0138,s3.json,Intelligent Tiering Infrequent Access per GB Mo
+ap-south-1,s3_it_archive_instant,USD/GB-month,0.005,s3.json,Intelligent Tiering Archive Instant Access
+ap-south-1,s3_it_monitoring,USD/object-month,2.5e-06,s3.json,Per object per month monitoring and automation fee for objects in Intelligent Tiering
+ap-south-1,s3_get_std,USD/request,4e-07,s3.json,GET and all other requests per Requests
+ap-south-1,s3_put_std,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests per Requests
+ap-south-1,s3_get_ia,USD/request,1e-06,s3.json,GET and all other requests to Standard Infrequent Access per Requests
+ap-south-1,s3_put_ia,USD/request,1e-05,s3.json,PUT COPY/POST or LIST requests to Standard Infrequent Access per Requests
+ap-south-1,s3_retrieval_ia,USD/GB,0.01,s3.json,Object Retrieval in Standard Infrequent Access per GB
+ap-south-1,s3_transition_ia,USD/request,1e-05,s3.json,Lifecycle Transition Requests into Standard Infrequent Access per Requests
+ap-south-1,s3_get_it,USD/request,4e-07,s3.json,GET and all other requests to Intelligent Tiering per Requests
+ap-south-1,s3_put_it,USD/request,5e-06,s3.json,PUT COPY/POST or LIST requests to Intelligent Tiering per Requests
+us-east-1,dto_internet_first10tb,USD/GB,0.09,datatransfer.json,DataTransfer External Outbound Next 10 TB
+us-west-2,dto_internet_first10tb,USD/GB,0.09,datatransfer.json,DataTransfer External Outbound Next 10 TB
+ca-central-1,dto_internet_first10tb,USD/GB,0.09,datatransfer.json,DataTransfer External Outbound Next 10 TB
+sa-east-1,dto_internet_first10tb,USD/GB,0.15,datatransfer.json,DataTransfer External Outbound Next 10 TB
+eu-west-1,dto_internet_first10tb,USD/GB,0.09,datatransfer.json,DataTransfer External Outbound Next 10 TB
+eu-west-3,dto_internet_first10tb,USD/GB,0.09,datatransfer.json,DataTransfer External Outbound Next 10 TB
+eu-central-1,dto_internet_first10tb,USD/GB,0.09,datatransfer.json,DataTransfer External Outbound Next 10 TB
+eu-north-1,dto_internet_first10tb,USD/GB,0.09,datatransfer.json,DataTransfer External Outbound Next 10 TB
+ap-southeast-2,dto_internet_first10tb,USD/GB,0.114,datatransfer.json,DataTransfer External Outbound Next 10 TB
+ap-southeast-1,dto_internet_first10tb,USD/GB,0.12,datatransfer.json,DataTransfer External Outbound Next 10 TB
+ap-northeast-1,dto_internet_first10tb,USD/GB,0.114,datatransfer.json,DataTransfer External Outbound Next 10 TB
+ap-south-1,dto_internet_first10tb,USD/GB,0.1093,datatransfer.json,DataTransfer External Outbound Next 10 TB
+us-east-1,alb_hour,USD/h,0.0225,elb.json,Application Load Balancer Hours
+us-east-1,alb_lcu_hour,USD/LCU-h,0.008,elb.json,Application Load Balancer LCU Hours
+us-west-2,alb_hour,USD/h,0.0225,elb.json,Application Load Balancer Hours
+us-west-2,alb_lcu_hour,USD/LCU-h,0.008,elb.json,Application Load Balancer LCU Hours
+ca-central-1,alb_hour,USD/h,0.02475,elb.json,Application Load Balancer Hours
+ca-central-1,alb_lcu_hour,USD/LCU-h,0.0088,elb.json,Application Load Balancer LCU Hours
+sa-east-1,alb_hour,USD/h,0.034,elb.json,Application Load Balancer Hours
+sa-east-1,alb_lcu_hour,USD/LCU-h,0.011,elb.json,Application Load Balancer LCU Hours
+eu-west-1,alb_hour,USD/h,0.0252,elb.json,Application Load Balancer Hours
+eu-west-1,alb_lcu_hour,USD/LCU-h,0.008,elb.json,Application Load Balancer LCU Hours
+eu-west-3,alb_hour,USD/h,0.02646,elb.json,Application Load Balancer Hours
+eu-west-3,alb_lcu_hour,USD/LCU-h,0.0084,elb.json,Application Load Balancer LCU Hours
+eu-central-1,alb_hour,USD/h,0.027,elb.json,Application Load Balancer Hours
+eu-central-1,alb_lcu_hour,USD/LCU-h,0.008,elb.json,Application Load Balancer LCU Hours
+eu-north-1,alb_hour,USD/h,0.02394,elb.json,Application Load Balancer Hours
+eu-north-1,alb_lcu_hour,USD/LCU-h,0.0076,elb.json,Application Load Balancer LCU Hours
+ap-southeast-2,alb_hour,USD/h,0.0252,elb.json,Application Load Balancer Hours
+ap-southeast-2,alb_lcu_hour,USD/LCU-h,0.008,elb.json,Application Load Balancer LCU Hours
+ap-southeast-1,alb_hour,USD/h,0.0252,elb.json,Application Load Balancer Hours
+ap-southeast-1,alb_lcu_hour,USD/LCU-h,0.008,elb.json,Application Load Balancer LCU Hours
+ap-northeast-1,alb_hour,USD/h,0.0243,elb.json,Application Load Balancer Hours
+ap-northeast-1,alb_lcu_hour,USD/LCU-h,0.008,elb.json,Application Load Balancer LCU Hours
+ap-south-1,alb_hour,USD/h,0.0239,elb.json,Application Load Balancer Hours
+ap-south-1,alb_lcu_hour,USD/LCU-h,0.008,elb.json,Application Load Balancer LCU Hours
+cf:United States,cf_dto_first10tb,USD/GB,0.085,cloudfront.json,Regional DT from United States to Internet First 10 TB
+cf:United States,cf_https_request,USD/request,1e-06,cloudfront.json,Request HTTPS Methods
+cf:EU,cf_dto_first10tb,USD/GB,0.085,cloudfront.json,Regional DT from EU to Internet First 10 TB
+cf:EU,cf_https_request,USD/request,1.2e-06,cloudfront.json,Request HTTPS Methods
+cf:Australia,cf_dto_first10tb,USD/GB,0.114,cloudfront.json,Regional DT from Australia to Internet First 10 TB
+cf:Australia,cf_https_request,USD/request,1.25e-06,cloudfront.json,Request HTTPS Methods
+cf:Any,cf_dto_free_gb_per_month,GB/month at price,1024.0,cloudfront.json,Regional DT from Any to Internet 0 upto 1024
+us-east-1,spot:m6i.large,USD/h,0.0345,spot.json,config.regions[us-east-1].m6i.large.linux
+us-east-1,spot:m6i.xlarge,USD/h,0.0899,spot.json,config.regions[us-east-1].m6i.xlarge.linux
+us-east-1,spot:m6i.2xlarge,USD/h,0.1384,spot.json,config.regions[us-east-1].m6i.2xlarge.linux
+us-east-1,spot:m6a.large,USD/h,0.0352,spot.json,config.regions[us-east-1].m6a.large.linux
+us-east-1,spot:m6a.xlarge,USD/h,0.0664,spot.json,config.regions[us-east-1].m6a.xlarge.linux
+us-east-1,spot:m6a.2xlarge,USD/h,0.1279,spot.json,config.regions[us-east-1].m6a.2xlarge.linux
+us-east-1,spot:m6g.large,USD/h,0.0311,spot.json,config.regions[us-east-1].m6g.large.linux
+us-east-1,spot:m6g.xlarge,USD/h,0.0824,spot.json,config.regions[us-east-1].m6g.xlarge.linux
+us-east-1,spot:m6g.2xlarge,USD/h,0.0946,spot.json,config.regions[us-east-1].m6g.2xlarge.linux
+us-east-1,spot:t3.large,USD/h,0.0212,spot.json,config.regions[us-east-1].t3.large.linux
+us-east-1,spot:t3.xlarge,USD/h,0.0391,spot.json,config.regions[us-east-1].t3.xlarge.linux
+us-east-1,spot:t3.2xlarge,USD/h,0.0754,spot.json,config.regions[us-east-1].t3.2xlarge.linux
+us-east-1,spot:c6i.large,USD/h,0.0267,spot.json,config.regions[us-east-1].c6i.large.linux
+us-east-1,spot:c6i.xlarge,USD/h,0.0638,spot.json,config.regions[us-east-1].c6i.xlarge.linux
+us-east-1,spot:c6i.2xlarge,USD/h,0.1291,spot.json,config.regions[us-east-1].c6i.2xlarge.linux
+us-west-2,spot:m6i.large,USD/h,0.0346,spot.json,config.regions[us-west-2].m6i.large.linux
+us-west-2,spot:m6i.xlarge,USD/h,0.071,spot.json,config.regions[us-west-2].m6i.xlarge.linux
+us-west-2,spot:m6i.2xlarge,USD/h,0.1172,spot.json,config.regions[us-west-2].m6i.2xlarge.linux
+us-west-2,spot:m6a.large,USD/h,0.0356,spot.json,config.regions[us-west-2].m6a.large.linux
+us-west-2,spot:m6a.xlarge,USD/h,0.0712,spot.json,config.regions[us-west-2].m6a.xlarge.linux
+us-west-2,spot:m6a.2xlarge,USD/h,0.1594,spot.json,config.regions[us-west-2].m6a.2xlarge.linux
+us-west-2,spot:m6g.large,USD/h,0.0285,spot.json,config.regions[us-west-2].m6g.large.linux
+us-west-2,spot:m6g.xlarge,USD/h,0.0602,spot.json,config.regions[us-west-2].m6g.xlarge.linux
+us-west-2,spot:m6g.2xlarge,USD/h,0.1296,spot.json,config.regions[us-west-2].m6g.2xlarge.linux
+us-west-2,spot:t3.large,USD/h,0.0294,spot.json,config.regions[us-west-2].t3.large.linux
+us-west-2,spot:t3.xlarge,USD/h,0.0546,spot.json,config.regions[us-west-2].t3.xlarge.linux
+us-west-2,spot:t3.2xlarge,USD/h,0.0924,spot.json,config.regions[us-west-2].t3.2xlarge.linux
+us-west-2,spot:c6i.large,USD/h,0.0327,spot.json,config.regions[us-west-2].c6i.large.linux
+us-west-2,spot:c6i.xlarge,USD/h,0.071,spot.json,config.regions[us-west-2].c6i.xlarge.linux
+us-west-2,spot:c6i.2xlarge,USD/h,0.1173,spot.json,config.regions[us-west-2].c6i.2xlarge.linux
+ca-central-1,spot:m6i.large,USD/h,0.0385,spot.json,config.regions[ca-central-1].m6i.large.linux
+ca-central-1,spot:m6i.xlarge,USD/h,0.0955,spot.json,config.regions[ca-central-1].m6i.xlarge.linux
+ca-central-1,spot:m6i.2xlarge,USD/h,0.1887,spot.json,config.regions[ca-central-1].m6i.2xlarge.linux
+ca-central-1,spot:m6a.large,USD/h,0.0392,spot.json,config.regions[ca-central-1].m6a.large.linux
+ca-central-1,spot:m6a.xlarge,USD/h,0.0915,spot.json,config.regions[ca-central-1].m6a.xlarge.linux
+ca-central-1,spot:m6a.2xlarge,USD/h,0.1879,spot.json,config.regions[ca-central-1].m6a.2xlarge.linux
+ca-central-1,spot:m6g.large,USD/h,0.0444,spot.json,config.regions[ca-central-1].m6g.large.linux
+ca-central-1,spot:m6g.xlarge,USD/h,0.0771,spot.json,config.regions[ca-central-1].m6g.xlarge.linux
+ca-central-1,spot:m6g.2xlarge,USD/h,0.1585,spot.json,config.regions[ca-central-1].m6g.2xlarge.linux
+ca-central-1,spot:t3.large,USD/h,0.0292,spot.json,config.regions[ca-central-1].t3.large.linux
+ca-central-1,spot:t3.xlarge,USD/h,0.0616,spot.json,config.regions[ca-central-1].t3.xlarge.linux
+ca-central-1,spot:t3.2xlarge,USD/h,0.1241,spot.json,config.regions[ca-central-1].t3.2xlarge.linux
+ca-central-1,spot:c6i.large,USD/h,0.0415,spot.json,config.regions[ca-central-1].c6i.large.linux
+ca-central-1,spot:c6i.xlarge,USD/h,0.0971,spot.json,config.regions[ca-central-1].c6i.xlarge.linux
+ca-central-1,spot:c6i.2xlarge,USD/h,0.1546,spot.json,config.regions[ca-central-1].c6i.2xlarge.linux
+sa-east-1,spot:m6i.large,USD/h,0.0302,spot.json,config.regions[sa-east-1].m6i.large.linux
+sa-east-1,spot:m6i.xlarge,USD/h,0.0583,spot.json,config.regions[sa-east-1].m6i.xlarge.linux
+sa-east-1,spot:m6i.2xlarge,USD/h,0.1081,spot.json,config.regions[sa-east-1].m6i.2xlarge.linux
+sa-east-1,spot:m6a.large,USD/h,0.0302,spot.json,config.regions[sa-east-1].m6a.large.linux
+sa-east-1,spot:m6a.xlarge,USD/h,0.0629,spot.json,config.regions[sa-east-1].m6a.xlarge.linux
+sa-east-1,spot:m6a.2xlarge,USD/h,0.1201,spot.json,config.regions[sa-east-1].m6a.2xlarge.linux
+sa-east-1,spot:m6g.large,USD/h,0.0255,spot.json,config.regions[sa-east-1].m6g.large.linux
+sa-east-1,spot:m6g.xlarge,USD/h,0.0316,spot.json,config.regions[sa-east-1].m6g.xlarge.linux
+sa-east-1,spot:m6g.2xlarge,USD/h,0.0689,spot.json,config.regions[sa-east-1].m6g.2xlarge.linux
+sa-east-1,spot:t3.large,USD/h,0.0308,spot.json,config.regions[sa-east-1].t3.large.linux
+sa-east-1,spot:t3.xlarge,USD/h,0.0436,spot.json,config.regions[sa-east-1].t3.xlarge.linux
+sa-east-1,spot:t3.2xlarge,USD/h,0.0669,spot.json,config.regions[sa-east-1].t3.2xlarge.linux
+sa-east-1,spot:c6i.large,USD/h,0.0272,spot.json,config.regions[sa-east-1].c6i.large.linux
+sa-east-1,spot:c6i.xlarge,USD/h,0.0608,spot.json,config.regions[sa-east-1].c6i.xlarge.linux
+sa-east-1,spot:c6i.2xlarge,USD/h,0.0896,spot.json,config.regions[sa-east-1].c6i.2xlarge.linux
+eu-west-1,spot:m6i.large,USD/h,0.0526,spot.json,config.regions[eu-west-1].m6i.large.linux
+eu-west-1,spot:m6i.xlarge,USD/h,0.1156,spot.json,config.regions[eu-west-1].m6i.xlarge.linux
+eu-west-1,spot:m6i.2xlarge,USD/h,0.2677,spot.json,config.regions[eu-west-1].m6i.2xlarge.linux
+eu-west-1,spot:m6a.large,USD/h,0.0557,spot.json,config.regions[eu-west-1].m6a.large.linux
+eu-west-1,spot:m6a.xlarge,USD/h,0.1129,spot.json,config.regions[eu-west-1].m6a.xlarge.linux
+eu-west-1,spot:m6a.2xlarge,USD/h,0.2628,spot.json,config.regions[eu-west-1].m6a.2xlarge.linux
+eu-west-1,spot:m6g.large,USD/h,0.0371,spot.json,config.regions[eu-west-1].m6g.large.linux
+eu-west-1,spot:m6g.xlarge,USD/h,0.0803,spot.json,config.regions[eu-west-1].m6g.xlarge.linux
+eu-west-1,spot:m6g.2xlarge,USD/h,0.1657,spot.json,config.regions[eu-west-1].m6g.2xlarge.linux
+eu-west-1,spot:t3.large,USD/h,0.0406,spot.json,config.regions[eu-west-1].t3.large.linux
+eu-west-1,spot:t3.xlarge,USD/h,0.0778,spot.json,config.regions[eu-west-1].t3.xlarge.linux
+eu-west-1,spot:t3.2xlarge,USD/h,0.1518,spot.json,config.regions[eu-west-1].t3.2xlarge.linux
+eu-west-1,spot:c6i.large,USD/h,0.0434,spot.json,config.regions[eu-west-1].c6i.large.linux
+eu-west-1,spot:c6i.xlarge,USD/h,0.0923,spot.json,config.regions[eu-west-1].c6i.xlarge.linux
+eu-west-1,spot:c6i.2xlarge,USD/h,0.1948,spot.json,config.regions[eu-west-1].c6i.2xlarge.linux
+eu-west-3,spot:m6i.large,USD/h,0.0518,spot.json,config.regions[eu-west-3].m6i.large.linux
+eu-west-3,spot:m6i.xlarge,USD/h,0.1099,spot.json,config.regions[eu-west-3].m6i.xlarge.linux
+eu-west-3,spot:m6i.2xlarge,USD/h,0.2201,spot.json,config.regions[eu-west-3].m6i.2xlarge.linux
+eu-west-3,spot:m6a.large,USD/h,0.0435,spot.json,config.regions[eu-west-3].m6a.large.linux
+eu-west-3,spot:m6a.xlarge,USD/h,0.0933,spot.json,config.regions[eu-west-3].m6a.xlarge.linux
+eu-west-3,spot:m6a.2xlarge,USD/h,0.1789,spot.json,config.regions[eu-west-3].m6a.2xlarge.linux
+eu-west-3,spot:m6g.large,USD/h,0.0406,spot.json,config.regions[eu-west-3].m6g.large.linux
+eu-west-3,spot:m6g.xlarge,USD/h,0.0685,spot.json,config.regions[eu-west-3].m6g.xlarge.linux
+eu-west-3,spot:m6g.2xlarge,USD/h,0.161,spot.json,config.regions[eu-west-3].m6g.2xlarge.linux
+eu-west-3,spot:t3.large,USD/h,0.0362,spot.json,config.regions[eu-west-3].t3.large.linux
+eu-west-3,spot:t3.xlarge,USD/h,0.0722,spot.json,config.regions[eu-west-3].t3.xlarge.linux
+eu-west-3,spot:t3.2xlarge,USD/h,0.1176,spot.json,config.regions[eu-west-3].t3.2xlarge.linux
+eu-west-3,spot:c6i.large,USD/h,0.0387,spot.json,config.regions[eu-west-3].c6i.large.linux
+eu-west-3,spot:c6i.xlarge,USD/h,0.0905,spot.json,config.regions[eu-west-3].c6i.xlarge.linux
+eu-west-3,spot:c6i.2xlarge,USD/h,0.1771,spot.json,config.regions[eu-west-3].c6i.2xlarge.linux
+eu-central-1,spot:m6i.large,USD/h,0.05,spot.json,config.regions[eu-central-1].m6i.large.linux
+eu-central-1,spot:m6i.xlarge,USD/h,0.1045,spot.json,config.regions[eu-central-1].m6i.xlarge.linux
+eu-central-1,spot:m6i.2xlarge,USD/h,0.193,spot.json,config.regions[eu-central-1].m6i.2xlarge.linux
+eu-central-1,spot:m6a.large,USD/h,0.0447,spot.json,config.regions[eu-central-1].m6a.large.linux
+eu-central-1,spot:m6a.xlarge,USD/h,0.1021,spot.json,config.regions[eu-central-1].m6a.xlarge.linux
+eu-central-1,spot:m6a.2xlarge,USD/h,0.1909,spot.json,config.regions[eu-central-1].m6a.2xlarge.linux
+eu-central-1,spot:m6g.large,USD/h,0.0464,spot.json,config.regions[eu-central-1].m6g.large.linux
+eu-central-1,spot:m6g.xlarge,USD/h,0.0681,spot.json,config.regions[eu-central-1].m6g.xlarge.linux
+eu-central-1,spot:m6g.2xlarge,USD/h,0.1772,spot.json,config.regions[eu-central-1].m6g.2xlarge.linux
+eu-central-1,spot:t3.large,USD/h,0.0403,spot.json,config.regions[eu-central-1].t3.large.linux
+eu-central-1,spot:t3.xlarge,USD/h,0.0832,spot.json,config.regions[eu-central-1].t3.xlarge.linux
+eu-central-1,spot:t3.2xlarge,USD/h,0.1572,spot.json,config.regions[eu-central-1].t3.2xlarge.linux
+eu-central-1,spot:c6i.large,USD/h,0.046,spot.json,config.regions[eu-central-1].c6i.large.linux
+eu-central-1,spot:c6i.xlarge,USD/h,0.0933,spot.json,config.regions[eu-central-1].c6i.xlarge.linux
+eu-central-1,spot:c6i.2xlarge,USD/h,0.1872,spot.json,config.regions[eu-central-1].c6i.2xlarge.linux
+eu-north-1,spot:m6i.large,USD/h,0.0155,spot.json,config.regions[eu-north-1].m6i.large.linux
+eu-north-1,spot:m6i.xlarge,USD/h,0.0421,spot.json,config.regions[eu-north-1].m6i.xlarge.linux
+eu-north-1,spot:m6i.2xlarge,USD/h,0.1075,spot.json,config.regions[eu-north-1].m6i.2xlarge.linux
+eu-north-1,spot:m6a.large,USD/h,,spot.json,NOT LISTED
+eu-north-1,spot:m6a.xlarge,USD/h,,spot.json,NOT LISTED
+eu-north-1,spot:m6a.2xlarge,USD/h,,spot.json,NOT LISTED
+eu-north-1,spot:m6g.large,USD/h,0.0171,spot.json,config.regions[eu-north-1].m6g.large.linux
+eu-north-1,spot:m6g.xlarge,USD/h,0.0318,spot.json,config.regions[eu-north-1].m6g.xlarge.linux
+eu-north-1,spot:m6g.2xlarge,USD/h,0.0627,spot.json,config.regions[eu-north-1].m6g.2xlarge.linux
+eu-north-1,spot:t3.large,USD/h,0.0181,spot.json,config.regions[eu-north-1].t3.large.linux
+eu-north-1,spot:t3.xlarge,USD/h,0.0306,spot.json,config.regions[eu-north-1].t3.xlarge.linux
+eu-north-1,spot:t3.2xlarge,USD/h,0.0567,spot.json,config.regions[eu-north-1].t3.2xlarge.linux
+eu-north-1,spot:c6i.large,USD/h,0.0215,spot.json,config.regions[eu-north-1].c6i.large.linux
+eu-north-1,spot:c6i.xlarge,USD/h,0.0493,spot.json,config.regions[eu-north-1].c6i.xlarge.linux
+eu-north-1,spot:c6i.2xlarge,USD/h,0.0783,spot.json,config.regions[eu-north-1].c6i.2xlarge.linux
+ap-southeast-2,spot:m6i.large,USD/h,0.0513,spot.json,config.regions[ap-southeast-2].m6i.large.linux
+ap-southeast-2,spot:m6i.xlarge,USD/h,0.0971,spot.json,config.regions[ap-southeast-2].m6i.xlarge.linux
+ap-southeast-2,spot:m6i.2xlarge,USD/h,0.1955,spot.json,config.regions[ap-southeast-2].m6i.2xlarge.linux
+ap-southeast-2,spot:m6a.large,USD/h,0.0488,spot.json,config.regions[ap-southeast-2].m6a.large.linux
+ap-southeast-2,spot:m6a.xlarge,USD/h,0.1036,spot.json,config.regions[ap-southeast-2].m6a.xlarge.linux
+ap-southeast-2,spot:m6a.2xlarge,USD/h,0.2175,spot.json,config.regions[ap-southeast-2].m6a.2xlarge.linux
+ap-southeast-2,spot:m6g.large,USD/h,0.0453,spot.json,config.regions[ap-southeast-2].m6g.large.linux
+ap-southeast-2,spot:m6g.xlarge,USD/h,0.081,spot.json,config.regions[ap-southeast-2].m6g.xlarge.linux
+ap-southeast-2,spot:m6g.2xlarge,USD/h,0.174,spot.json,config.regions[ap-southeast-2].m6g.2xlarge.linux
+ap-southeast-2,spot:t3.large,USD/h,0.04,spot.json,config.regions[ap-southeast-2].t3.large.linux
+ap-southeast-2,spot:t3.xlarge,USD/h,0.0665,spot.json,config.regions[ap-southeast-2].t3.xlarge.linux
+ap-southeast-2,spot:t3.2xlarge,USD/h,0.1316,spot.json,config.regions[ap-southeast-2].t3.2xlarge.linux
+ap-southeast-2,spot:c6i.large,USD/h,0.0527,spot.json,config.regions[ap-southeast-2].c6i.large.linux
+ap-southeast-2,spot:c6i.xlarge,USD/h,0.1134,spot.json,config.regions[ap-southeast-2].c6i.xlarge.linux
+ap-southeast-2,spot:c6i.2xlarge,USD/h,0.2191,spot.json,config.regions[ap-southeast-2].c6i.2xlarge.linux
+ap-southeast-1,spot:m6i.large,USD/h,0.0467,spot.json,config.regions[ap-southeast-1].m6i.large.linux
+ap-southeast-1,spot:m6i.xlarge,USD/h,0.1032,spot.json,config.regions[ap-southeast-1].m6i.xlarge.linux
+ap-southeast-1,spot:m6i.2xlarge,USD/h,0.1831,spot.json,config.regions[ap-southeast-1].m6i.2xlarge.linux
+ap-southeast-1,spot:m6a.large,USD/h,0.052,spot.json,config.regions[ap-southeast-1].m6a.large.linux
+ap-southeast-1,spot:m6a.xlarge,USD/h,0.1029,spot.json,config.regions[ap-southeast-1].m6a.xlarge.linux
+ap-southeast-1,spot:m6a.2xlarge,USD/h,0.2064,spot.json,config.regions[ap-southeast-1].m6a.2xlarge.linux
+ap-southeast-1,spot:m6g.large,USD/h,0.0475,spot.json,config.regions[ap-southeast-1].m6g.large.linux
+ap-southeast-1,spot:m6g.xlarge,USD/h,0.0772,spot.json,config.regions[ap-southeast-1].m6g.xlarge.linux
+ap-southeast-1,spot:m6g.2xlarge,USD/h,0.1926,spot.json,config.regions[ap-southeast-1].m6g.2xlarge.linux
+ap-southeast-1,spot:t3.large,USD/h,0.0362,spot.json,config.regions[ap-southeast-1].t3.large.linux
+ap-southeast-1,spot:t3.xlarge,USD/h,0.074,spot.json,config.regions[ap-southeast-1].t3.xlarge.linux
+ap-southeast-1,spot:t3.2xlarge,USD/h,0.139,spot.json,config.regions[ap-southeast-1].t3.2xlarge.linux
+ap-southeast-1,spot:c6i.large,USD/h,0.0429,spot.json,config.regions[ap-southeast-1].c6i.large.linux
+ap-southeast-1,spot:c6i.xlarge,USD/h,0.0894,spot.json,config.regions[ap-southeast-1].c6i.xlarge.linux
+ap-southeast-1,spot:c6i.2xlarge,USD/h,0.1964,spot.json,config.regions[ap-southeast-1].c6i.2xlarge.linux
+ap-northeast-1,spot:m6i.large,USD/h,0.0476,spot.json,config.regions[ap-northeast-1].m6i.large.linux
+ap-northeast-1,spot:m6i.xlarge,USD/h,0.0941,spot.json,config.regions[ap-northeast-1].m6i.xlarge.linux
+ap-northeast-1,spot:m6i.2xlarge,USD/h,0.2071,spot.json,config.regions[ap-northeast-1].m6i.2xlarge.linux
+ap-northeast-1,spot:m6a.large,USD/h,0.0517,spot.json,config.regions[ap-northeast-1].m6a.large.linux
+ap-northeast-1,spot:m6a.xlarge,USD/h,0.0971,spot.json,config.regions[ap-northeast-1].m6a.xlarge.linux
+ap-northeast-1,spot:m6a.2xlarge,USD/h,0.2042,spot.json,config.regions[ap-northeast-1].m6a.2xlarge.linux
+ap-northeast-1,spot:m6g.large,USD/h,0.0507,spot.json,config.regions[ap-northeast-1].m6g.large.linux
+ap-northeast-1,spot:m6g.xlarge,USD/h,0.1028,spot.json,config.regions[ap-northeast-1].m6g.xlarge.linux
+ap-northeast-1,spot:m6g.2xlarge,USD/h,0.2129,spot.json,config.regions[ap-northeast-1].m6g.2xlarge.linux
+ap-northeast-1,spot:t3.large,USD/h,0.0383,spot.json,config.regions[ap-northeast-1].t3.large.linux
+ap-northeast-1,spot:t3.xlarge,USD/h,0.0582,spot.json,config.regions[ap-northeast-1].t3.xlarge.linux
+ap-northeast-1,spot:t3.2xlarge,USD/h,0.0922,spot.json,config.regions[ap-northeast-1].t3.2xlarge.linux
+ap-northeast-1,spot:c6i.large,USD/h,0.0449,spot.json,config.regions[ap-northeast-1].c6i.large.linux
+ap-northeast-1,spot:c6i.xlarge,USD/h,0.0907,spot.json,config.regions[ap-northeast-1].c6i.xlarge.linux
+ap-northeast-1,spot:c6i.2xlarge,USD/h,0.1895,spot.json,config.regions[ap-northeast-1].c6i.2xlarge.linux
+ap-south-1,spot:m6i.large,USD/h,0.0399,spot.json,config.regions[ap-south-1].m6i.large.linux
+ap-south-1,spot:m6i.xlarge,USD/h,0.0683,spot.json,config.regions[ap-south-1].m6i.xlarge.linux
+ap-south-1,spot:m6i.2xlarge,USD/h,0.1439,spot.json,config.regions[ap-south-1].m6i.2xlarge.linux
+ap-south-1,spot:m6a.large,USD/h,0.026,spot.json,config.regions[ap-south-1].m6a.large.linux
+ap-south-1,spot:m6a.xlarge,USD/h,0.0553,spot.json,config.regions[ap-south-1].m6a.xlarge.linux
+ap-south-1,spot:m6a.2xlarge,USD/h,0.1126,spot.json,config.regions[ap-south-1].m6a.2xlarge.linux
+ap-south-1,spot:m6g.large,USD/h,0.0221,spot.json,config.regions[ap-south-1].m6g.large.linux
+ap-south-1,spot:m6g.xlarge,USD/h,0.0512,spot.json,config.regions[ap-south-1].m6g.xlarge.linux
+ap-south-1,spot:m6g.2xlarge,USD/h,0.1013,spot.json,config.regions[ap-south-1].m6g.2xlarge.linux
+ap-south-1,spot:t3.large,USD/h,0.0334,spot.json,config.regions[ap-south-1].t3.large.linux
+ap-south-1,spot:t3.xlarge,USD/h,0.053,spot.json,config.regions[ap-south-1].t3.xlarge.linux
+ap-south-1,spot:t3.2xlarge,USD/h,0.0862,spot.json,config.regions[ap-south-1].t3.2xlarge.linux
+ap-south-1,spot:c6i.large,USD/h,0.0382,spot.json,config.regions[ap-south-1].c6i.large.linux
+ap-south-1,spot:c6i.xlarge,USD/h,0.078,spot.json,config.regions[ap-south-1].c6i.xlarge.linux
+ap-south-1,spot:c6i.2xlarge,USD/h,0.1552,spot.json,config.regions[ap-south-1].c6i.2xlarge.linux
